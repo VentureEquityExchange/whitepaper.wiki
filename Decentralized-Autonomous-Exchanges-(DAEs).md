@@ -11,6 +11,7 @@ Increasingly, the need for decentralized financial services has become vital to 
 
 By decentralizing financial services through Turing-complete contracts on the Ethereum network, the risks associated with centralized services can be mitigated, thus increasing the security and stability of the financial service to the market participant, and ensuring the autonomy of the service itself.
 
+***
 **Motivation for Autonomy**
 
 The purpose of financial markets is to discover price equilibrium in alignment with fair value. In other words, when the nominal value of its asset is in alignment with its real value. 
@@ -26,7 +27,7 @@ By creating financial services through Turing-complete contracts in which all ma
 Moreover, writing the financial service as Turing-complete contract on the decentralized Ethereum network ensures the autonomy of the financial service itself, thus ensuring the autonomy of market participants to engage with that service equally.
 
 
-
+***
 **Turing-complete Example of a Decentralized Autonomous Exchange (DAE) Contract**
 
 As solidity code: 
