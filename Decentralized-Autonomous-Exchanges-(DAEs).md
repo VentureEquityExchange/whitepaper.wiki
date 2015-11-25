@@ -27,14 +27,65 @@ Moreover, writing the financial service as Turing-complete contract on the decen
 
 
 
-**Turing-complete Example of a Decentralized Autonomous Exchange**
+**Turing-complete Example of a Decentralized Autonomous Exchange (DAE) Contract**
+
+As solidity code: 
 
 ```
-contract Exchange {
+contract Exchange is Venture {
+	struct Bid {
+		address venture;
+		address buyer;
+		uint shares;
+		uint date;	
+	}
 
+	struct Ask {
+		address venture;
+		address seller;
+		uint shares;
+		uint date;
+	}
+
+	event NewBid(address v, address _buyer, uint _shares);
+	event NewAsk(address v, address _seller, uint _shares);
+
+	Bid [] public bids;
+	Ask [] public asks;
+
+	function bid(address _venture) returns (bool){
+		Bid B;
+		B = Bid({venture: _venture, buyer: msg.sender, shares: msg.value, date: block.timestamp});
+		bids.push(B);
+
+	}
+
+	function ask(address _venture) returns (bool){
+		Ask A;
+		A = Ask({venture: _venture, seller: msg.sender, shares: msg.valye, date: block.timestamp});
+		asks.push(A);
+	}
+
+	function settlement() returns (bool){
+		// Handle the settlement of asks/bids;
+	}
 }
+
+```
+***
+
+As byte code:
+
 ```
 
+```
+***
+
+As EVM assembly code:
+```
+
+```
+***
 
 
 
