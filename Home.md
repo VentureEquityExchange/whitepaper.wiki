@@ -1,4 +1,4 @@
-Venture Equity Exchange | White Paper
+### VΞNTURΞ ΞQUITY ΞXCHANGΞ | White Paper
 
 ***
 
