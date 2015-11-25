@@ -1,1 +1,1 @@
-VΞNTURΞ ΞQUITY ΞXCHANGΞ | Empowering Ventures since 2015 | (c) Ryan M. Tate, Alex B. Christian
+VΞNTURΞ ΞQUITY ΞXCHANGΞ | Empowering Ventures Everywhere since 2015 | (c) Ryan M. Tate, Alex B. Christian
