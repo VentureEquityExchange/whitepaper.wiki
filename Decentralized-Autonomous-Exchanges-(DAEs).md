@@ -23,7 +23,9 @@ The social, political, and economic results of a long-running inefficient market
 
 By creating financial services through Turing-complete contracts in which all market participants agree to and may participate in equally, with equally deterministic outcomes, the financial service can ensure autonomy to all market participants.
 
-Moreover, writing the financial service as 
+Moreover, writing the financial service as Turing-complete contract on the decentralized Ethereum network ensures the autonomy of the financial service itself, thus ensuring the autonomy of market participants to engage in that service equally.
+
+
 
 
 
