@@ -62,7 +62,7 @@ contract Exchange is Venture {
 
 	function ask(address _venture) returns (bool){
 		Ask A;
-		A = Ask({venture: _venture, seller: msg.sender, shares: msg.valye, date: block.timestamp});
+		A = Ask({venture: _venture, seller: msg.sender, shares: msg.value, date: block.timestamp});
 		asks.push(A);
 	}
 
