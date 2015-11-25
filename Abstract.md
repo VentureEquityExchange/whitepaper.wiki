@@ -1,4 +1,4 @@
-### VΞNTURΞ ΞQUITY ΞXCHANGΞ | White Paper
+### VΞNTURΞ ΞQUITY ΞXCHANGΞ | Abstract
 
 ***
 
