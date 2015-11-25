@@ -1,0 +1,1 @@
+VΞNTURΞ ΞQUITY ΞXCHANGΞ | TRADΞ DΞSK
