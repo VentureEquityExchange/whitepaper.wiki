@@ -6,6 +6,7 @@ _TRADΞ DΞSK is a desktop application for market participants to interact with 
 **Download TRADΞ DΞSK**
 
 > Targeting official release in Q1 of 2016. Check github repository for alpha versions.
+
 > TRADΞ DΞSK Github Repository
 
 ***
