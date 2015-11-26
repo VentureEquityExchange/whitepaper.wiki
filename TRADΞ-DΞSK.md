@@ -1,6 +1,6 @@
 ### VΞNTURΞ ΞQUITY ΞXCHANGΞ | TRADΞ DΞSK
 
-_TRADΞ DΞSK is a desktop application for market participants to interact with Decentralized Autonomous Ventures (DAVs) registered through VΞNTURΞ ΞQUITY ΞXCHANGΞ; allowing market participants to buy/sell equity ownership and manage their shareholder rights' in DAVs through their local Ethereum nodes._
+_TRADΞ DΞSK is a desktop application for market participants to interact with Decentralized Autonomous Ventures (DAVs) registered through VΞNTURΞ ΞQUITY ΞXCHANGΞ; allowing market participants to buy/sell equity ownership and manage their shareholder rights in DAVs through their local Ethereum nodes._
 
 ***
 **TRADΞ DΞSK Features**
