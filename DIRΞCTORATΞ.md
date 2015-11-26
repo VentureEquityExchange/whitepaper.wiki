@@ -6,6 +6,7 @@ _DIRΞCTORATΞ is a desktop application for ventures to register Decentralized A
 **Download DIRΞCTORATΞ**
 
 > Targeting official release in Q1 of 2016. Check github repository for alpha versions.
+
 > DIRΞCTORATΞ Github Repository
 
 ***
@@ -21,4 +22,4 @@ _DIRΞCTORATΞ is a desktop application for ventures to register Decentralized A
 ***
 **Operating System Requirements**
 
-
+DIRΞCTORATΞ is available for Mac OS X, Linux, and Windows operating systems.
