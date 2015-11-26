@@ -3,6 +3,12 @@
 _TRADΞ DΞSK is a desktop application for market participants to interact with Decentralized Autonomous Ventures (DAVs) registered through VΞNTURΞ ΞQUITY ΞXCHANGΞ; allowing market participants to buy/sell equity ownership and manage their shareholder rights in DAVs through their local Ethereum nodes._
 
 ***
+**Download TRADΞ DΞSK**
+
+> Targeting official release in Q1 of 2016. Check github repository for alpha versions.
+> TRADΞ DΞSK Github Repository
+
+***
 **TRADΞ DΞSK Features**
 
 * Buying/selling equity ownership in DAVs through DAEs;
