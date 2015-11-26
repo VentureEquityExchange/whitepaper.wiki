@@ -5,7 +5,8 @@ _DIRΞCTORATΞ is a desktop application for ventures to register Decentralized A
 ***
 **Download DIRΞCTORATΞ**
 
-> See the DIRΞCTORATΞ github repository: 
+> Targeting official release in Q1 of 2016. Check github repository for alpha versions.
+> DIRΞCTORATΞ Github Repository
 
 ***
 **DIRΞCTORATΞ Features**
