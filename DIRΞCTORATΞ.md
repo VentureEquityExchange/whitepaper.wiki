@@ -5,7 +5,7 @@ _DIRΞCTORATΞ is a desktop application for ventures to register Decentralized A
 ***
 **DIRΞCTORATΞ Features**
 
-* Register venture as a Decentralized Autonomous Venture (DAV) on VΞNTURΞ ΞQUITY ΞXCHANGΞ;
+* Register a Decentralized Autonomous Venture (DAV) on VΞNTURΞ ΞQUITY ΞXCHANGΞ;
 * Raise capital for the DAV through issuance of equity shares;
 * Submit financial reports in accordance with International Financial Reporting Standards (IFRS);
 * Issue proposals for shareholder voting;
@@ -14,3 +14,5 @@ _DIRΞCTORATΞ is a desktop application for ventures to register Decentralized A
  
 ***
 **Operating System Requirements**
+
+
