@@ -3,6 +3,11 @@
 _DIRΞCTORATΞ is a desktop application for ventures to register Decentralized Autonomous Ventures (DAVs) on VΞNTURΞ ΞQUITY ΞXCHANGΞ via the Ethereum network; providing the directors of the DAV the ability to issue equity shares, raise capital, submit financial reports, and manage shareholder relations._
 
 ***
+**Download DIRΞCTORATΞ**
+
+> See the DIRΞCTORATΞ github repository: 
+
+***
 **DIRΞCTORATΞ Features**
 
 * Register a Decentralized Autonomous Venture (DAV) on VΞNTURΞ ΞQUITY ΞXCHANGΞ;
