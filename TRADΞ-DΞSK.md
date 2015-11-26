@@ -7,7 +7,7 @@ _TRADΞ DΞSK is a desktop application for market participants to interact with 
 
 * Buying/selling equity ownership in DAVs through DAEs;
 * Conduct due diligence and analysis on DAVs;
-* Review market performance of equity price in DAVs
+* Review market performance of equity price of DAVs
 * Review and audit financial reports of DAVs;
 * Engage in shareholder meeting video conferences with directors of DAVs;
 * Create and issue proposals for shareholder voting;
