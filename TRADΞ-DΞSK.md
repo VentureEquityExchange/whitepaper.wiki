@@ -7,7 +7,7 @@ _TRADΞ DΞSK is a desktop application for market participants to interact with 
 
 > Targeting official release in Q1 of 2016. Check github repository for alpha versions.
 
-> TRADΞ DΞSK Github Repository
+> [TRADΞ DΞSK Github Repository](https://github.com/VentureEquityExchange/TRADE-DESK)
 
 ***
 **TRADΞ DΞSK Features**
