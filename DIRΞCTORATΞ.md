@@ -7,7 +7,7 @@ _DIRΞCTORATΞ is a desktop application for ventures to register Decentralized A
 
 > Targeting official release in Q1 of 2016. Check github repository for alpha versions.
 
-> DIRΞCTORATΞ Github Repository
+> [DIRΞCTORATΞ Github Repository](https://github.com/VentureEquityExchange/DIRECTORATE)
 
 ***
 **DIRΞCTORATΞ Features**
