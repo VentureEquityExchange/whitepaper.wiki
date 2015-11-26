@@ -14,7 +14,7 @@ By decentralizing financial services through Turing-complete contracts on the Et
 ***
 **Motivation for Autonomy**
 
-The purpose of financial markets is to discover price equilibrium in alignment with fair value. In other words, when the nominal value of its asset is in alignment with its real value. 
+The purpose of financial markets is to discover price equilibrium of an asset in alignment with its fair value. In other words, when the nominal value of an asset is in alignment with its real value. 
 
 In order for any market to operate efficiently, all market participants must have the autonomy to participate equally in the market. In economics, game theory asserts that if a game is unfair, participants will not participate in the game, unless the game is in the participant's favor or the participant is unknowing of the fairness of the game.
 
