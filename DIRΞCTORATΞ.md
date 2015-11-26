@@ -1,4 +1,4 @@
-### | DIRΞCTORATΞ
+### VΞNTURΞ ΞQUITY ΞXCHANGΞ | DIRΞCTORATΞ
 
 _DIRΞCTORATΞ is a desktop application for ventures to create DAVs, issue equity shares, raise capital, submit financial reports, and manage shareholder relations._
 
