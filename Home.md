@@ -1,7 +1,7 @@
 ### VΞNTURΞ ΞQUITY ΞXCHANGΞ | White Paper
 
 
-_Please use the navigation on the right of your screen to locate information. ---------------->_
+_This white paper is produced in wiki form, as it is a working document. The contents of this document are still developing. Please use side navigation to browse document contents. ---->_
 
 ***
 
