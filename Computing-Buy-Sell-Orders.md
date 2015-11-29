@@ -8,7 +8,7 @@ Shareholders of a company may sell their shares by submitting an Ask Order on a 
 
 Only shareholders who own the asset in their account wallet may submit an Ask Order.
 An Ask Order consists of the number of shares the shareholder would like to sell and the price per share the shareholder is requesting.
-Peer Market Exchange verifies if the shareholder holds the correct quantity of the shares before any Ask Order is accepted.
+Venture Equity Exchange verifies if the shareholder holds the correct quantity of the shares before any Ask Order is accepted.
 
 The Ask Order is valid as long as the shareholder maintains the quantity of the shares is his/her account. If the shareholder’s does not hold the correct quantity of shares provided in the Ask Order, then the order is cancelled and removed from listing.
 All Ask Orders are outstanding until a matching Bid Order completes the transaction, or the shareholder removes the Ask Order from his/her dashboard.
