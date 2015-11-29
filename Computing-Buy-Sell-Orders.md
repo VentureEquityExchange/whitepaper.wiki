@@ -4,8 +4,8 @@ Users can buy and sell Venture equity through a decentralized autonomous exchang
 
 **Selling Shares by Submitting an Ask Order**
 
-Shareholders of a company may sell their shares by submitting an Ask Order on a company’s publicly listed page under the ‘Exchange’ tab. The URL convention is:
-https://peermarket.exchange/ticker-of-company/listed
+Shareholders of a company may sell their shares by submitting an Ask Order on a company’s publicly listed page under the ‘Exchange’ tab.
+
 Only shareholders who own the asset in their account wallet may submit an Ask Order.
 An Ask Order consists of the number of shares the shareholder would like to sell and the price per share the shareholder is requesting.
 Peer Market Exchange verifies if the shareholder holds the correct quantity of the shares before any Ask Order is accepted.
@@ -15,7 +15,7 @@ All Ask Orders are outstanding until a matching Bid Order completes the transact
 
 All open Ask Orders are publicly listed.
 
-Buying Shares by Submitting a Bid Order
+**Buying Shares by Submitting a Bid Order**
 
 Only investors who have sufficient Ether amounts in their account wallet may submit a Bid Order. If the amount of Bitcoins in their wallet falls below the amount of the Bid Order, then the order is cancelled and removed from listing.
 
