@@ -1,0 +1,11 @@
+**Decentralised Autonomous Organisations.**
+
+Organisations that use computational tasks to optimise the throughput of business operations and minimise the cost of those operations. Rebuilding structures of a company through autonomous smart contracts.
+
+**Digital Assets.**
+
+Digital assets distributed amongst parties involved in the autonomous organisation.
+
+**Property and Rights.**
+
+Property and rights are in a typical share structure that is held by users online through the Ethereum network.
