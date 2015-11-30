@@ -32,8 +32,9 @@ A successful exchange between buyer and seller occurs when the buyer’s bid ord
 
 If the quantity of the ask order is greater than the quantity of the bid order, the ask order remains outstanding and the remaining share quantity of the ask order is listed.
 
-The exchange includes the transaction hashes of the transaction that sent the shares and the transaction that sent the Ether. These transactions may be inspected on the Ether Blockchain.
-Impact of the Transaction on the Company’s Market Valuation.
+The exchange includes the transaction hashes of the transaction that sent the shares and the transaction that sent the Ether. These transactions may be inspected on the Ethereum Blockchain.
+
+**Impact of the Transaction on the Company’s Market Valuation**
 
 The Market Valuation of the company fluctuates when a transaction occurs. The ask price per share and the number of shares transacted are used to calculate a new weighted average price per share for the company.
 
