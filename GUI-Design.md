@@ -4,7 +4,7 @@
 `register : function(address, contractaddress, contenthash, next){`
         `var payload = {jsonrpc: '2.0',method: 'admin_register',params: [address, contractaddress, contenthash],id: 1};`
         `gethIPC(payload, function(data){`
-            `next(data.result);`
+            ``next(data.result);`
         `});    `
     `},`
 
