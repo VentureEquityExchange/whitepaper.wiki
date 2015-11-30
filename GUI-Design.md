@@ -10,13 +10,13 @@
 
 Will register content hash to the codehash (hash of the code of the contract on contractaddress). The register transaction is sent from the address in the first parameter. The transaction needs to be processed and confirmed on the canonical chain for the registration to take effect. Register functions holds the contact address, contract address and hash.
 
- ` `  exportChain : function(file, next){``
-        ``var payload = {jsonrpc: '2.0',method: 'admin_exportChain',params: [file],id: 1};``
-        ``gethIPC(payload, function(data){``
-            ``console.log(data);``
-            ``next(data.result);``
-        ``});``
-    ``},``
+ ` `  exportChain : function(file, next){
+        var payload = {jsonrpc: '2.0',method: 'admin_exportChain',params: [file],id: 1};
+        gethIPC(payload, function(data){
+            console.log(data);
+            next(data.result);
+        });
+    },``
 
 Exports current Ethereum blockchain on the testnet or exports current Ethereum chain so that other users can import in the other blockchains or relatable chains.
 
