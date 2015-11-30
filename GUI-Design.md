@@ -1,12 +1,12 @@
 **Functions of the GUI Development (GUI Features)**
 
 
-`  register : function(address, contractaddress, contenthash, next){`
-        `var payload = {jsonrpc: '2.0',method: 'admin_register',params: [address, contractaddress, contenthash],id: 1};`
-        `gethIPC(payload, function(data){`
-            `next(data.result);`
-        `});    `
-    `},`
+`  register : function(address, contractaddress, contenthash, next){
+        var payload = {jsonrpc: '2.0',method: 'admin_register',params: [address, contractaddress, contenthash],id: 1};
+        gethIPC(payload, function(data){
+            next(data.result);
+        });    
+    },`
 
 Will register content hash to the codehash (hash of the code of the contract on contractaddress). The register transaction is sent from the address in the first parameter. The transaction needs to be processed and confirmed on the canonical chain for the registration to take effect. Register functions holds the contact address, contract address and hash.
 
