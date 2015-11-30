@@ -322,14 +322,14 @@ This process unlocks the Ethereum account for the user, so when a user inputs a 
 };
 
 API that is offered in the Ethereum network this shows all transactions in the specified wallet. Number of pending/queued transactions.
-
  exports.Admin = {
     datadir : function(next){
          var payload = {jsonrpc: '2.0',method: 'admin_datadir',params: [],id: 1};
         gethIPC(payload, function(data){
             next(data.result);
         });
-    },
+    },``
+
 
 Export Admin API data.
 
