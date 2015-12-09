@@ -174,7 +174,7 @@ Sets the the gasprice for the miner.
             next(data.result);
         });
     }
-}``
+},``
 
 Sets the the ether base, the address that will receive mining rewards.
 
