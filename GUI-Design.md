@@ -78,15 +78,15 @@ Solidity contracts can have a special form of comments that form the basis of th
 
 When sending a transaction to a contract, Registry lookup and url fetching is used to retrieve authentic contract Info for it. It allows for prompting a user with authentic contract-specific confirmation messages.
 
-   ``getContractInfo : function(address, next){
-        var payload = {jsonrpc: '2.0',method: 'admin_getContractInfo',params: [address],id: 1};``
+   ```getContractInfo : function(address, next){
+        var payload = {jsonrpc: '2.0',method: 'admin_getContractInfo',params: [address],id: 1};```
 
 This will retrieve the contract info (JSON) for a contract on the address
 
-        gethIPC(payload, function(data){
+        ```gethIPC(payload, function(data){
             next(data.result);
         });
-    },
+    },```
 
 Interprocess communication (IPC) is a set of programming interfaces that allow a programmer to coordinate activities among different program processes
 
