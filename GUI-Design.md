@@ -20,12 +20,12 @@ Will register content hash to the codehash (hash of the code of the contract on 
 
 Exports current Ethereum blockchain on the testnet or exports current Ethereum chain so that other users can import in the other blockchains or relatable chains.
 
-    ``chainSyncStatus : function(next){``
-        ``var payload = {jsonrpc: '2.0',method: 'admin_chainSyncStatus',params: [],id: 1};``
-        ``gethIPC(payload, function(data){``
-            ``next(data.result.blocksAvailable, data.result.blocksWaitingForImport, data.result.estimate,`` ``data.result.importing);``
-        ``});``
-    ``},``
+    `chainSyncStatus : function(next){`
+        `var payload = {jsonrpc: '2.0',method: 'admin_chainSyncStatus',params: [],id: 1};`
+        `gethIPC(payload, function(data){`
+            `next(data.result.blocksAvailable, data.result.blocksWaitingForImport, data.result.estimate,` `data.result.importing);`
+        `});`
+    `},`
 
 Shows the synching of the chain status in relation to the client GUI of the ethereum network.
 
