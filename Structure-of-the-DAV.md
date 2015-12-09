@@ -8,7 +8,7 @@ Funding Objectives
  ```bytes32 purpose; - How will the venture use the capital raised.```
 ```= }```
 
-``This function allows users to see the amount a DAV is planning to raise and the amount of stock that a DAV is offering. It also allows users to see why the specific company is seeking funds.order-matching mechanism inside the contract). Delegation would also exist Liquid Democracy-style, generalising the concept of a "board of directors".” -- https://github.com/ethereum/wiki/wiki/White-Paper#financial-derivatives-and-stable-value-currencies``
+This function allows users to see the amount a DAV is planning to raise and the amount of stock that a DAV is offering. It also allows users to see why the specific company is seeking funds.order-matching mechanism inside the contract). Delegation would also exist Liquid Democracy-style, generalising the concept of a "board of directors".” -- https://github.com/ethereum/wiki/wiki/White-Paper#financial-derivatives-and-stable-value-currencies
 
 
 ``Debts of the company (DAV)``
