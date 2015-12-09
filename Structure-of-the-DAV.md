@@ -1,6 +1,6 @@
-``Uses and functions of the Initial DAV contact``
+Uses and functions of the Initial DAV contact
 
-``Funding Objectives``
+Funding Objectives
 
 ```struct FundingObjective {```
  ```uint amount; - Amount that the DAV is planning to raise.```
