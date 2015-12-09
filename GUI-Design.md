@@ -312,7 +312,7 @@ Allows the user to delete an associated Ethereum account.
 
 This process unlocks the Ethereum account for the user, so when a user inputs a password the Ethereum password the account is unlocked and therefore usable.
 
- exports.TxPool = {
+ ``exports.TxPool = {
     status : function(next){
         var payload = {jsonrpc: '2.0',method: 'txpool_status',params: [],id: 1};
         gethIPC(payload, function(data){
