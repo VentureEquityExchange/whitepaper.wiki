@@ -11,7 +11,7 @@ Funding Objectives
 This function allows users to see the amount a DAV is planning to raise and the amount of stock that a DAV is offering. It also allows users to see why the specific company is seeking funds.order-matching mechanism inside the contract). Delegation would also exist Liquid Democracy-style, generalising the concept of a "board of directors".” -- https://github.com/ethereum/wiki/wiki/White-Paper#financial-derivatives-and-stable-value-currencies
 
 
-``Debts of the company (DAV)``
+Debts of the company (DAV)
 
  ``struct OutstandingDebts {``
         ``bool hasDebt; - Yes/No value to see if company has any debt value``
@@ -21,16 +21,16 @@ This function allows users to see the amount a DAV is planning to raise and the 
         ``uint total; - Total amount of short and long term debt.``
     ``}``
 
-``This function of the DAV allows users to see if the specific company holds any debt on a relative time ratio and if so, what the interest rate is on a specific debt. Liabilities in data form help to understand how an organization is doing in relation to profit value.``
+This function of the DAV allows users to see if the specific company holds any debt on a relative time ratio and if so, what the interest rate is on a specific debt. Liabilities in data form help to understand how an organization is doing in relation to profit value.
 
-``Domicile ( Location of the DAV)``
+Domicile ( Location of the DAV)
 
-struct Domicile {
-        bytes32 country; - Country that the DAV will be operating in.
-        bytes32 state; - State that the DAV will be operating in 
-        bytes32 city; - City that the DAV will be operating in.
-        uint latitude; - Geolocation coordinates of location. (Investor protection)
-        uint longitude; Geolocation coordinates of location. (Investor protection)
+``struct Domicile {``
+       ``bytes32 country; - Country that the DAV will be operating in.``
+       ``bytes32 state; - State that the DAV will be operating in.`` 
+       ``bytes32 city; - City that the DAV will be operating in.``
+       ``uint latitude; - Geolocation coordinates of location. (Investor protection)``
+       ``uint longitude; Geolocation coordinates of location. (Investor protection)``
     }
 
 This function of the DAV allows investors to see what country the DAV will be operating in from state and city and even coordinates. This helps accurately assess legal implications and for users to selectively understand where and how a company is operating and if there is any risk involved.
