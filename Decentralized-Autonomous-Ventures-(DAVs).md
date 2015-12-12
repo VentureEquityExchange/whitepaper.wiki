@@ -16,11 +16,20 @@ contract Venture {...}
 
 This example, although basic, provides the basis for thinking about what a Decentralized Autonomous Venture (DAV) consists of; simply, a DAV might be a single contract. Or it might consist of set of contracts as in the next example.
 
-Example: Venture inherits contract properties of Directed to be used as an extensible service to the DAV.
+Example: Venture inherits contract properties of Directed.
 
 ```
 contract Directed {...}
 contract Venture is Directed {...}
 ```
 
+This set of contracts is also considered a DAV; although, a fully-featured DAV is likely to consist of several contracts and make use of Library contracts to be called.
+
+Example: Library Contract
+```
+library FinancialRatios {...}
+contract Venture {
+
+}
+```
 
