@@ -23,13 +23,28 @@ contract Directed {...}
 contract Venture is Directed {...}
 ```
 
-This set of contracts is also considered a DAV; although, a fully-featured DAV is likely to consist of several contracts and make use of Library contracts to be called.
+This set of contracts is also considered a DAV; although, a fully-featured DAV is likely to consist of several contracts and make use of library contracts to extend its functionality.
 
 Example: Library Contract
 ```
-library FinancialRatios {...}
-contract Venture {
+library FinancialRatios {
+    function GrossProfit(uint Revenue, uint CostOfSales) returns (uint){
+        return uint(Revenue - CostOfSales);
+    }
+}
 
+contract FinancialStatements {
+    uint public revenue = 100; 
+    uint public cos = 50; 
+}
+
+contract Venture is FinancialStatements {
+    function Venture(){}
+    
+    function calc() returns (uint){
+        return FinancialRatios.GrossProfit(revenue, cos);
+        
+    }
 }
 ```
 
