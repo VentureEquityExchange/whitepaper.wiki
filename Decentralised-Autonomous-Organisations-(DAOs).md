@@ -9,3 +9,10 @@ Digital assets distributed amongst parties involved in the autonomous organisati
 **Property and Rights.**
 
 Property and rights are in a typical share structure that is held by users online through the Ethereum network.
+
+**Eco-system of Decentralized Services and Organizations**
+
+Things like standardized libraries, middleware, etc... that interachangeable.
+
+Growing a network effect of DAOs => DAO-2-DAO business.
+
