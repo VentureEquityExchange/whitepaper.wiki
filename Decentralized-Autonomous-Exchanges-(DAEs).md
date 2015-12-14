@@ -55,11 +55,11 @@ Bids/Asks are executed by best-spread first; Remainder Bids/Asks remain outstand
 import "Shareholders.sol";
 
 contract Exchange is Shareholders {
-    struct Ask {
-        address seller;
-        uint shares;
-        uint price;
-        uint date;
+    struct Ask { 
+        address seller; **Sellers Ethereum Address**
+        uint shares; **Integer(Number of value that is placed as the seller).**
+        uint price; **Integer(Of relative ask value that the seller asks for as price).**
+        uint date; **Interger(Number (Date) on contract date of settlement).**
     }   
     
     struct Bid {
