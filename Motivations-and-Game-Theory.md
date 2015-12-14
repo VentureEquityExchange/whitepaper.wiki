@@ -22,7 +22,7 @@ Ai is the player with perfect set of information.
  
 
 
-In other words, on a centralized exchange, the gatekeepers or player 1 benefit from assymetric information.  They now the true game 
+In other words, on a centralized exchange, the gatekeepers or player 1 benefit from assymetric information.  They know the true game 
 being played.  They understand the markets and use ‘signaling’ to gain a larger payoff from the game then player II. 
 In state α, player 1 knows the game, player 2 does not know the game, and player 1 knows this latter fact. This is the state of financial markets. 
 
