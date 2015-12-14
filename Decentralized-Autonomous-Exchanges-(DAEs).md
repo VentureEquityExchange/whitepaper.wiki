@@ -32,17 +32,17 @@ import "Shareholders.sol";
 
 contract Exchange is Shareholders {
     struct Ask { 
-        address seller; **Sellers Ethereum Address**
-        uint shares; **Integer(Number of share value that is placed as the seller).**
-        uint price; **Integer(Of relative ask value that the seller confirms for as price).**
-        uint date; **Interger(Number (Date) on contract date of settlement).**
+        address seller; 
+        uint shares; 
+        uint price; 
+        uint date; 
     }   
     
     struct Bid {
-        address buyer; **Buyers Ethereum Address**
-        uint shares; **Integer(Number of share value that is placed as the Buyer).**
-        uint price; **Integer(Of relative ask value that the buyer confirms for as price).**
-        uint date; **Interger(Number (Date) on contract date of settlement).**
+        address buyer; 
+        uint shares; 
+        uint price; 
+        uint date; 
     }
     
     mapping(address => Ask) public asks;
