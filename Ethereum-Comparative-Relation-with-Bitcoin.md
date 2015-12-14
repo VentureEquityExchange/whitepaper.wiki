@@ -10,7 +10,7 @@ Ethereum employs new concept built upon this model:
 
 (B)Ether Address receive (Hash to receive Eth into user account)
 
-... Transaction received by confirmations.
+... Transaction received by confirmations (node discovery in the network).
 
 (C) Prediction that the Ethereum network consents on that transaction. Via peer vote (peer vote can also be used in the programming methodology of Ethereum smart contracts).
 
