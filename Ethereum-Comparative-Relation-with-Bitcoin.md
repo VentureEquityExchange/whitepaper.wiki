@@ -6,9 +6,9 @@ Sending Bitcoin is a process of:
 (B) Receivers Address. 
 (C) Under condition of network consent.
 
-Ethereum employs a new concept built upon this model:
+Ethereum employs a new concept built upon this model: (Note: Ether is the currency of the Ethereum network for transactions(network strength) and contract deployment.
 
-(X)Eth (Number of Eth).
+(X)Ether (Number of Eth).
 (A)Ether Address(Hash to send Eth into a user account).
 
 (B)Ether Address receive (Hash to receive Eth into user account).
