@@ -2,7 +2,7 @@ In data communication, a physical network node may either be a data communicatio
 
 On a finite timeline this model only relates to hardware infrastructure requirements.
 
-On the inherent advantages of the peer to peer decentralized network, configuration to initial servers is optimal. Meaning installation and testing can be configured to an optimal standard.
+On the inherent advantages of the peer to peer decentralized network, configuration to initial servers is optimal. Meaning installation and testing can be configured to the best synchronized value of p2p products.
 
 All resources and data is shared across the network. All peers back the strength of the network, this is the network effect:
 
