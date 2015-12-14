@@ -1,5 +1,7 @@
 # To be moved to DAEs Section
 
+
+
 **Buying and Selling Options**
 
 Users can buy and sell Venture equity through a decentralized autonomous exchange. This allows users to purchase equity from other users and sell equity to other users on the ethereum network acting like a typical stock exchange. Fees from the issuance of equity are collected by ventureequity.exchange via smart contract, ensuring a portion of the funds raised are sent to ventureequity.exchange.
