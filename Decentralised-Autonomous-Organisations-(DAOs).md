@@ -16,3 +16,5 @@ Things like standardized libraries, middleware, etc... that interachangeable.
 
 Growing a network effect of DAOs => DAO-2-DAO business.
 
+Opmtimally for progression of DAOs to develop they should be able to work with each other and have the availability to interact with each other.
+
