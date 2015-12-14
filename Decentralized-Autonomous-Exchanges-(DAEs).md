@@ -30,76 +30,197 @@ Moreover, writing the financial service as Turing-complete contract on the decen
 ***
 **Turing-complete Example of a Decentralized Autonomous Exchange (DAE) Contract**
 
-As solidity code: 
+The `Shareholders` contract below is a simplified example of a contract that keeps record of the Ethereum accounts that hold shares in the venture. It is used by the `Exchange` contract to autonomously execute transactions and maintain record of current shareholders. It also provides public transparency of ventures' shareholders.
 
 ```
-contract Exchange is Venture {
-	struct Bid {
-		address venture;
-		address buyer;
-		uint shares;
-		uint date;	
-	}
+contract Shareholders {
+    struct Shareholder {
+        address account;
+        uint sharesHeld;
+    }
+    
+    mapping(address => Shareholder) public shareholders;
+    
+    function Shareholders(){}
+}
+```
 
-	struct Ask {
-		address venture;
-		address seller;
-		uint shares;
-		uint date;
-	}
+The `Exchange` contract provides a service to the venture itself; allowing shareholders to submit Ask orders, and potential investors to submit Bid orders.
 
-	event NewBid(address v, address _buyer, uint _shares);
-	event NewAsk(address v, address _seller, uint _shares);
+This contract provides public functions for checking whether a bid/ask is 'In the Market', the current min/max of the open bids/asks, and provides functions for ensuring a bid/ask is valid.
 
-	Bid [] public bids;
-	Ask [] public asks;
+Bids/Asks are executed by best-spread first; Remainder Bids/Asks remain outstanding, unless cancelled by the transaction owner.
 
-	function bid(address _venture) returns (bool){
-		Bid B;
-		B = Bid({venture: _venture, buyer: msg.sender, shares: msg.value, date: block.timestamp});
-		bids.push(B);
+```
+import "Shareholders.sol";
 
-	}
+contract Exchange is Shareholders {
+    struct Ask {
+        address seller;
+        uint shares;
+        uint price;
+        uint date;
+    }   
+    
+    struct Bid {
+        address buyer;
+        uint shares;
+        uint price;
+        uint date;
+    }
+    
+    mapping(address => Ask) public asks;
+    mapping(address => Bid) public bids;
+    Ask[] public Asks;
+    Bid[] public Bids;
+    
+    function ValidBid(address _buyer, uint _shares, uint _price) returns (bool){
+        if(_buyer == 0x0 || _shares == 0 || _price == 0 || _buyer.balance < _price*_shares)
+            return false;
+        return true;
+    }
+    
+    function ValidAsk(address _seller, uint _shares, uint _price) returns (bool){
+        if(_seller == 0x0 || _shares == 0 || _price == 0 || asks[_seller].shares < _shares)
+            return false;
+        return true;
+    }
+    
+    function SubmitAsk(address _seller, uint _shares, uint _price) returns (bool){
+        if(!ValidAsk(_seller, _shares, _price))
+            return false;
+        uint dated = now;
+        Asks.push(Ask({seller : _seller, shares : _shares, price : _price, date: dated}));
+        asks[_seller].seller = _seller;
+        asks[_seller].shares = _shares;
+        asks[_seller].price = _price;
+        asks[_seller].date = dated;
+        return true;
+    }
+    
+    function SubmitBid(address _buyer, uint _shares, uint _price) returns (bool){
+        if(!ValidBid(_buyer, _shares, _price))
+            return false;
+        if(BidInMarket(_shares, _price))
+            // true => determine best spread => execute;
+            return true;
+        
+        
+        // Push to Bids if order cannot be executed;
+        uint dated = now;
+        Bids.push(Bid({buyer : _buyer, shares : _shares, price : _price, date: dated}));
+        bids[_buyer].buyer = _buyer;
+        bids[_buyer].shares = _shares;
+        bids[_buyer].price = _price;
+        bids[_buyer].date = dated;
+        return true;
+    }
+    
+    function BidInMarket(uint _shares, uint _price) returns (bool){
+       uint min;
+       uint max;
+       (min, max) = MinMaxAsk();
+       if(min < _price)
+            return true;
+        return false;
+    }
+    
+    function AskInMarket(uint _shares, uint _price) returns (bool){
+        uint min;
+        uint max;
+        (min, max) = MinMaxBid();
+        if(max > _price)
+            return true;
+        return false;
+    }
+    
+    function SortAsks() returns (uint[] _sorted){
+        uint[] asks;
+        asks.length = 0;
+        for(uint i = 0; i < Asks.length; i++)
+            asks.push(Asks[i].price);
+        return sort(asks);
+    }
+    
+    function SortBids() returns (uint[] _sorted){
+        uint[] bids;
+        bids.length = 0;
+        for(uint i = 0; i < Bids.length; i++)
+            bids.push(Bids[i].price);
+        return sort(bids);
+    }
+    
+    function AskMatches(uint _price) internal returns (address []){
+        address[] matches;
+        matches.length = 0;
+        for(uint i = 0; i < Asks.length; i++)
+            if(Asks[i].price <= _price)
+                matches.push(Asks[i].seller);
+        return matches;
+    }
+    
+    function BidMatches(uint _price) internal returns (address []){
+        address[] matches;
+        matches.length = 0;
+        for(uint i = 0; i < Bids.length; i++)
+            if(Bids[i].price >= _price)
+                matches.push(Bids[i].buyer);
+        return matches;
+    }
+    
+    function MinMaxAsk() returns (uint _min, uint _max){
+        uint min = SortAsks()[0];
+        uint max = SortAsks()[Asks.length - 1];
+        return (min, max);
+    }
+    
+    function MinMaxBid() returns (uint _min, uint _max){
+        uint min = SortBids()[0];
+        uint max = SortBids()[Bids.length - 1];
+        return (min, max);
+    }
+    
+    function sort(uint[] arr) internal returns (uint[]) {
+      uint minIdx; 
+      uint temp;
+      uint len = arr.length;
+      for(var i = 0; i < len; i++){
+        minIdx = i;
+        for(var j = i+1; j<len; j++){
+           if(arr[j]<arr[minIdx]){
+              minIdx = j;
+           }
+        }
+        temp = arr[i];
+        arr[i] = arr[minIdx];
+        arr[minIdx] = temp;
+      }
+      return arr;
+    }
+        
+    function ExecuteOrder(address _buyer, address _seller, uint _shares, uint _price) internal returns (bool){
+        if(!ValidBid(_buyer, _shares, _price) || !ValidAsk(_seller, _shares, _price))
+            return false;
+        // _price == msg.value in production;
+        _seller.send(_price); // Buyer sends msg.value ({value : x}) with contract transaction to pay seller;
+        shareholders[_seller].sharesHeld -= _shares;
+        
+        if(shareholders[_buyer].account == 0x0)
+            shareholders[_buyer].account = _buyer;
+        
+        shareholders[_buyer].sharesHeld += _shares;
+        return true;
+    }
+}
+```
 
-	function ask(address _venture) returns (bool){
-		Ask A;
-		A = Ask({venture: _venture, seller: msg.sender, shares: msg.value, date: block.timestamp});
-		asks.push(A);
-	}
+The 'Venture' contract inherits 'Exchange' and its methods. As a result, the exchange becomes a service of the Venture itself; accessible directly by shareholders and potential investors by making the appropriate call to the Venture contract address over the Ethereum network.
 
-	function settlement() returns (bool){
-		// Handle the settlement of asks/bids;
-	}
+```
+import "Exchange.sol";
+
+contract Venture is Exchange {
+    function Venture(){}
 }
 
 ```
-***
-
-As byte code:
-
-```
-
-```
-***
-
-As EVM assembly code:
-```
-
-```
-***
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
