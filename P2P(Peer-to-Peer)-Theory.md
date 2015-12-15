@@ -21,3 +21,7 @@ Root of a 51% Attack:
 `Network Power (NP)(Hashrate) ≥(>=) 51%(NP)(Hashrate)` 
 
 On typical Bitcoin proof of work network.
+
+Proof of Stake
+
+Proof-of-stake is a method by which a cryptocurrency blockchain network aims to achieve distributed consensus. While the proof-of-work method asks users to repeatedly run hashing algorithms to validate electronic transactions,proof-of-stake asks users to prove ownership of a certain amount of currency (their "stake" in the currency).
