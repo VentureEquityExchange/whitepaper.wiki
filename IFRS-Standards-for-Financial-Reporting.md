@@ -1,3 +1,5 @@
+International Financial Reporting Standards (IFRS) are designed as a common global language for business affairs so that company accounts are understandable and comparable across international boundaries. They are a consequence of growing international shareholding and trade and are particularly important for companies that have dealings in several countries. They are progressively replacing the many different national accounting standards. They are the rules to be followed by accountants to maintain books of accounts which are comparable, understandable, reliable and relevant as per the users internal or external.
+
 Financial Reporting of DAVs.
 
 DAVs submit financial reports in accordance with International Financial Reporting Standards (IFRS) accounting principles. All data of financial reports are publically visible on the ethereum network, but are immutable. The purpose of financial reporting is to provide shareholders and market participants meaningful information about the performance of the DAVs operations and financial health.
