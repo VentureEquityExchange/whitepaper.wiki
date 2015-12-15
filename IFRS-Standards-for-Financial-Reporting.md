@@ -5,6 +5,8 @@ The objective of this IFRS is to ensure that an entity’s first IFRS financial 
 ``(b)`` provides a suitable starting point for accounting in accordance with  International Financial Reporting Standards (IFRSs); and 
 ``(c)`` can be generated at a cost that does not exceed the benefits. 
 
+IFRS 2012 IFRS 1 First-time Adoption of International Financial Reporting Standards http://www.ifrs.org/IFRSs/Documents/English%20Web%20summaries/IFRS%201.pdf
+
 Financial Reporting of DAVs.
 
 DAVs submit financial reports in accordance with International Financial Reporting Standards (IFRS) accounting principles. All data of financial reports are publically visible on the ethereum network, but are immutable. The purpose of financial reporting is to provide shareholders and market participants meaningful information about the performance of the DAVs operations and financial health.
