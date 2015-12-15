@@ -18,4 +18,6 @@ Availability uptime of services.
 
 Root of a 51% Attack:
 
-`Network Power (NP)(Hashrate) ≥(>=) 51%(NP)(Hashrate)` on typical Bitcoin proof of work network.
+`Network Power (NP)(Hashrate) ≥(>=) 51%(NP)(Hashrate)` 
+
+On typical Bitcoin proof of work network.
