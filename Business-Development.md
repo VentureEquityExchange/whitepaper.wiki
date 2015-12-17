@@ -16,3 +16,5 @@
 
 **Financial and Legal Juridictions alignment because of one formidable structure.**
 
+**Consultancy opportunities for the idea of Private network.**
+
