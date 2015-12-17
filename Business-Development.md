@@ -5,3 +5,7 @@
 **Decentralized smart contracts will be better for company operation because:**
 
 **Broud network of users of an organization due to democratic assembly because of peer voting structures.**
+
+**API Structures are changeable so development always has to continue to a new code base.**
+
+**Local Ethereum node, calling through a desktop application becase it's more secure.**
