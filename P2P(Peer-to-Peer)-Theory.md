@@ -46,6 +46,8 @@ With Proof of Work, the probability of mining a block depends on the work done b
 
 Some argue that methods based on Proof of Work alone might lead to a low network security in a cryptocurrency with block incentives that decline over time (like bitcoin) due to Tragedy of the Commons, and Proof of Stake is one way of changing the miner's incentives in favor of higher network security. 
 
+**Data as a Determinant Value.**
+
 Data =  Representation of value on the Bitcoin network or any crypto network.
 
 Supply acts like a true understanding much like how much gold there is currently available to be mined and what is available on the open market.
