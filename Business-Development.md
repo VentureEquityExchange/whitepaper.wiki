@@ -26,6 +26,6 @@ Decentralized smart contracts will be better for company operation because:
 
 * Investment in startups across the World.
 
-* Disrupting force with regards to Accountcy.
+* Disrupting force with regards to Accountancy.
 
 
