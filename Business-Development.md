@@ -38,13 +38,13 @@ Decentralized smart contracts will be better for company operation because:
 
 * Standardized smart contracts to build out financial infrastructure.
 
-* Applications are based on protocols these can be interatable with each organization thus expansion of blockchain technology and active systems need to to be more interoperable in current systems.
+* Applications are based on protocols these can be interactable with each organization through decentralized applications, thus expansion of blockchain technology and active systems need to to be more interoperable in current systems.
 
 * Quick access on access to a financial market through the local desktop application.
 
 * Immediate and developed and ideas on that market.
 
-* Creation of exchange but allow others to use this infrastructure.
+* Creation of exchange and api structures that allow others to use this infrastructure.
 
 * Immediate Blockchain infrastructure use, due to immediate use - updating financial infrastructure.
 
