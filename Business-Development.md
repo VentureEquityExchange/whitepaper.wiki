@@ -6,7 +6,7 @@
 
 Decentralized smart contracts will be better for company operation because:
 
-* Broad network of users of an organization due to democratic assembly of peer-to-peer voting structures.
+* Broad network of users due to democratic assembly of peer-to-peer voting structures.
 
 * API Structures are changeable so development always has to continue to a new code base.
 
