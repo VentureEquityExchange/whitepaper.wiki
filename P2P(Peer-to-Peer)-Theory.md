@@ -50,4 +50,6 @@ Some argue that methods based on Proof of Work alone might lead to a low network
 
 Data =  Representation of value on the Bitcoin network or any crypto network.
 
+Data is also a value or an asset. In typical business terms: research and development, documentation, user base and interactions with a website(hits) is valuable data. With regard to cryptographic currency, the same standards can be applied with regard to data storage and interaction with the p2p entity itself.
+
 Supply acts like a true understanding much like how much gold there is currently available to be mined and what is available on the open market.
