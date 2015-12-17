@@ -18,3 +18,8 @@
 
 **Consultancy opportunities for the idea of Private network.**
 
+**Stock exchanges and governments want.**
+
+**Investment Vehicle for Foreign Investment.**
+
+**Investment in startups across the World.**
