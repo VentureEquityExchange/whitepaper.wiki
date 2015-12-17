@@ -1,13 +1,13 @@
 // Can't seem to insert mathematical symbols on Github.. Full extensive form charts and Bayesian Equations to be included on PDF and word versions of Whitepaper. 
 
-A)	Why Decentralized Autonomous Ventures? 
+**A)	Why Decentralized Autonomous Ventures? **
 
 Over the past several decades, economists, business strategists, and political thinkers alike have all grappled with the nature of the firm and the myriad ways in which the modern corporation and its stakeholders (employees, management, shareholders, and customers) have failed to optimize relationships among themselves.   Insights from game theory, a subset of economics which mathematically models the conflict and cooperation between intelligent rational decision makers demonstrates that structures do matter, and that existing corporate structures may not allow for optimal relationships among constituents of a corporation without the presences of potentially coercive third party (i.e the government) to enforce good behavior.
 
 
-Decentralized Autonomous Ventures are programmed. 
+Decentralized Autonomous Ventures are programmed.
 
-Why Decentralized Autonomous Exchanges?
+**Why Decentralized Autonomous Exchanges?**
 
 B) 
 The sub-prime lending crisis of 2007 laid bear to the entire world what both financial many knew all-along; prices in our financial markets have not been set by fair market forces of supply and demand. Instead, market is structured such that prices are artificially set by players who capitalize on information asymmetries between . 
