@@ -16,5 +16,9 @@ Things like standardized libraries, middleware, etc... that interachangeable.
 
 Growing a network effect of DAOs => DAO-2-DAO business.
 
+
+Progression of DAO's.
+
+Typicall DAO's have been simply singular data structures, with the integration of smart contracts programmable organisational values are an opportunity along with autonomous financial values. This new structure of mathematical programmable structures within finance has the opportunity to reduce cost of accountancy value.
 Opmtimally for progression of DAOs to develop they should be able to work with each other and have the availability to interact with each other.
 
