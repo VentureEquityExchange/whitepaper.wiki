@@ -14,3 +14,5 @@
 
 **Network effect gained through conceptual developments and iterations in a transparent forum.**
 
+**Financial and Legal Juridictions alignment because of one formidable structure.**
+
