@@ -4,7 +4,7 @@
 
 * Smarter Investment Vehicle for Foreign Direct Investment that allows for decentralised immutable governence.
 
-Decentralized smart contracts will be better for company operation because:
+Decentralized smart contracts used through our system will be better for company operation because:
 
 * Broad network of users due to democratic assembly of peer-to-peer voting structures.
 
