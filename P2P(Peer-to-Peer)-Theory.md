@@ -1,10 +1,20 @@
+**Introduction.**
+
 Peer-to-peer (P2P) computing or networking is a distributed application architecture that partitions tasks or work loads between peers. Peers are equally privileged, equipotent participants in the application. They are said to form a peer-to-peer network of nodes.
 
-In data communication, a physical network node may either be a data communication equipment (DCE) such as a modem, hub, bridge or switch; or a data terminal equipment (DTE) such as a digital telephone handset, a printer or a host computer, for example a router, a workstation or a server. Through the use of the node, derivative network information is spread through a network effect of (nodes) this gives all data relatable to the first set of transpired data. This is the conception of the decentralized network. Data is shared on all nodes in this network making data immutable and giving the availability of:
+**Architecture of Nodes and the Network Effect.**
+
+In data communication, a physical network node may either be a data communication equipment (DCE) such as a modem, hub, bridge or switch; or a data terminal equipment (DTE) such as a digital telephone handset, a printer or a host computer, for example a router, a workstation or a server. Through the use of the node, derivative network information is spread through a network effect of (nodes) this gives all data relatable to the first set of transpired data(blockchain). This is the conception of the decentralized network. 
+
+**Data as a Concept on a Storage p2p System.**
+
+Data is shared on all nodes in this network making data immutable and giving the availability of:
 
  ``(P) peers = (N) nodes x (Ds) data storage.``     
 
 On a finite timeline this model only relates to hardware infrastructure requirements.
+
+**Inherent Advantages of Peer to Peer Decentralized Network.**
 
 On the inherent advantages of the peer to peer decentralized network, configuration to initial servers is optimal. Meaning installation and testing can be configured to the best synchronized value.
 
