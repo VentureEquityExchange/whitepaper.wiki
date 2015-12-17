@@ -10,3 +10,6 @@ Our transparent platform will enable ventures of all sizes, in every corner of t
 
 
 "It has enormous potential – to bypass corruption, to bypass fraud, to improve efficiency, and to enhance freedom." - Lessig. 
+
+
+Confucius's principles had a basis in common Chinese tradition and belief. He championed strong family loyalty, ancestor worship, respect of elders . He also recommended family as a basis for ideal government. He wrote the well-known principle "Do not do to others what you do not want done to yourself", the Golden Rule.
