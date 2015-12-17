@@ -16,23 +16,23 @@ On a finite timeline this model only relates to hardware infrastructure requirem
 
 **Inherent Advantages of Peer to Peer Decentralized Network.**
 
-On the inherent advantages of the peer to peer decentralized network, configuration to initial servers is optimal. Meaning installation and testing can be configured to the best synchronized value.
+* On the inherent advantages of the peer to peer decentralized network, configuration to initial servers is optimal. Meaning installation and testing can be configured to the best synchronized value.
 
-All resources and data is shared across the network. All peers back the strength of the network, this is the network effect:
+* All resources and data is shared across the network. All peers back the strength of the network, this is the network effect:
 
-In economics and business, a network effect (also called network externality or demand-side economies of scale) is the effect that one user of a good or service has on the value of that product to other people. When a network effect is present, the value of a product or service is dependent on the number of others using it.
+* In economics and business, a network effect (also called network externality or demand-side economies of scale) is the effect that one user of a good or service has on the value of that product to other people. When a network effect is present, the value of a product or service is dependent on the number of others using it.
 
-Reliable uptime dependancy is optimised because, of lack of server/security vulnerability and initial cost of service/purchase.
+* Reliable uptime dependancy is optimised because, of lack of server/security vulnerability and initial cost of service/purchase.
 
-Availability uptime of services.
+* Availability uptime of services.
 
-Root of a 51% Attack:
+**Root of a 51% Attack**
 
 `Network Power (NP)(Hashrate) ≥(>=) 51%(NP)(Hashrate)` 
 
 On typical Bitcoin proof of work network.
 
-Proof of Stake
+**Proof of Stake**
 
 Proof-of-stake is a method by which a cryptocurrency blockchain network aims to achieve distributed consensus. While the proof-of-work method asks users to repeatedly run hashing algorithms to validate electronic transactions,proof-of-stake asks users to prove ownership of a certain amount of currency (their "stake" in the currency).
 
