@@ -10,6 +10,8 @@ The consensus problem requires agreement among a number of processes for a singl
 
 One approach to generating consensus is for all processes to agree on a majority value. In this context, a majority requires at least one more than half of available votes (where each process is given a vote). However one or more faulty processes may skew the resultant outcome such that consensus may not be reached or reached incorrectly. Consensus is achieved in the network by the peers or nodes voting on what process to follow through with. Ethereum has built on the consensus operations of Bitcoin with voting systems and smart contracts, through consensus of the network we can view all embedded data and belive this data is viable and real. This method can be used in both Bitcoin and Ethereum however Ethereum offers more data malleability options.
 
+**Industry Options and Internal Corporation Tech Strategy.**
+
 Ethereum has the ability with the use of consensus networks to change particular industries:
 
 Financial models can greatly benefit a transparent accountancy system that is automatically created in the blockchain making balance sheets and other such company information easier to create and disseminate.
