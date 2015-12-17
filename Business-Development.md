@@ -1,25 +1,25 @@
-* **Perspectives of Development and Business Opportunity.**
+**Perspectives of Development and Business Opportunity.**
 
-* **Organizational Decision making on the Blockchain**
+* Organizational Decision making on the Blockchain.
 
-* **Smarter Investment Vehicle for Foreign Direct Investment that allows for decentralised immutable governence.**
+* Smarter Investment Vehicle for Foreign Direct Investment that allows for decentralised immutable governence.
 
-* **Decentralized smart contracts will be better for company operation because:**
+Decentralized smart contracts will be better for company operation because:
 
-* **Broad network of users of an organization due to democratic assembly of peer-to-peer voting structures.**
+* Broad network of users of an organization due to democratic assembly of peer-to-peer voting structures.
 
-* **API Structures are changeable so development always has to continue to a new code base.**
+* API Structures are changeable so development always has to continue to a new code base.
 
-* **Local Ethereum node, calling through a IPC socket because the RPC calls are not exposed to the ethernet.**
+* Local Ethereum node, calling through a IPC socket because the RPC calls are not exposed to the ethernet.
 
-* **Network effect gained through conceptual developments and iterations in a transparent forum.**
+* Network effect gained through conceptual developments and iterations in a transparent forum.
 
-* **Financial and Legal Jurisdictions alignment because of one formidable structure.**
+* Financial and Legal Jurisdictions alignment because of one formidable structure.
 
-* **Consultancy opportunities for the idea of Private network.**
+* Consultancy opportunities for the idea of Private network.
 
-* ** National DAV stock exchanges and government regulatory partnerships.**
+* National DAV stock exchanges and government regulatory partnerships.
 
-* **Investment Vehicle for Foreign Investment.**
+* Investment Vehicle for Foreign Investment.
 
-* **Investment in startups across the World.**
+* Investment in startups across the World.
