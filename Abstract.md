@@ -2,7 +2,7 @@
 
 ***
 
-A.	Abstract
+**A.	Abstract**
 
 Extending programmability to the Blockchain (an immutable distributed ledger first implemented by Bitcoin), the Ethereum platform makes possible Decentralized Autonomous Organizations - corporations whose bylaws are entirely programmed and self-enforcing. Venture Equity Exchange (VEX) aims to build upon Ethereum’s distributed consensus technology to provide startup ventures and their stakeholders with a secure and ‘trustless’ tool to manage and exchange equity. Our transparent platform will enable ventures of all sizes, in every corner of the globe to raise capital, issues shares, and communicate with their shareholders. The platform opens new opportunities to retail and institutional investors alike to allocate a part of their portfolio into low risk, high yielding, sustainable ventures from Nairobi to Taipei. We ultimately aim to help facilitate the internet age’s first wave of peer-to-peer foreign direct investment, and catalyze equitable, localized, economic growth.  
 
