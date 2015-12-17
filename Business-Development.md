@@ -50,4 +50,6 @@ Decentralized smart contracts will be better for company operation because:
 
 * Natural synergy of accounts payable, direction of invoicing will create profit maximisation of the industry.
 
+* Standards of tech changes, disruption of systems is a natural process of business evolution.
+
 
