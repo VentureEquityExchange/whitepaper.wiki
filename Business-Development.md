@@ -16,6 +16,8 @@ Decentralized smart contracts will be better for company operation because:
 
 * Financial and Legal Jurisdictions alignment because of one formidable structure.
 
+* International business can be conducted from anywhere in the world.
+
 * Consultancy opportunities for the idea of Private network.
 
 * National DAV stock exchanges and government regulatory partnerships.
