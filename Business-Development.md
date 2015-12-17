@@ -32,6 +32,10 @@ Decentralized smart contracts will be better for company operation because:
 
 * Remittance opportunities with regard to the decentralized exchange. Trading fees at 0% give active trading and investment opportunities.
 
+* Creation of an open exchange/ other indexes.
+
+* Standardized rules of each individual countries can be applied.
+
 
 
 
