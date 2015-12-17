@@ -12,7 +12,7 @@ Decentralized smart contracts will be better for company operation because:
 
 * Local Ethereum node, calling through a IPC socket because the RPC calls are not exposed to the ethernet.
 
-* Network effect gained through conceptual developments and iterations in a transparent forum.
+* Network effect gained through conceptual developments and iterations in a transparent ledger.
 
 * Financial and Legal Jurisdictions alignment because of one formidable structure.
 
