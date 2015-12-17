@@ -33,3 +33,7 @@ Proof of Stake is a proposed alternative to Proof of Work. Like proof of work, p
 With Proof of Work, the probability of mining a block depends on the work done by the miner (e.g. CPU/GPU cycles spent checking hashes). With Proof of Stake, the resource that's compared is the amount of Bitcoin a miner holds - someone holding 1% of the Bitcoin can mine 1% of the "Proof of Stake blocks".
 
 Some argue that methods based on Proof of Work alone might lead to a low network security in a cryptocurrency with block incentives that decline over time (like bitcoin) due to Tragedy of the Commons, and Proof of Stake is one way of changing the miner's incentives in favor of higher network security. 
+
+Data =  Representation of value on the Bitcoin network or any crypto network.
+
+Supply acts like a true understanding much like how much gold there is currently available to be mined and what is available on the open market.
