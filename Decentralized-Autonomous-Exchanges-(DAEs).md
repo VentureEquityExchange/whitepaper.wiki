@@ -4,7 +4,7 @@ _'Decentralized Autonomous Exchanges' (DAEs) are Turing-complete contractual set
 
 
 ***
-**Turing-complete Example of a Decentralized Autonomous Exchange (DAE) Contract**
+**Example of a Decentralized Autonomous Exchange (DAE) Contract**
 
 The `Shareholders` contract below is a simplified example of a contract that keeps record of the Ethereum accounts that hold shares in the venture. It is used by the `Exchange` contract to autonomously execute transactions and maintain record of current shareholders. It also provides public transparency of ventures' shareholders.
 
