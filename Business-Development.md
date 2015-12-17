@@ -1,3 +1,5 @@
+**Perspectives of Development and Business Opportunity.**
+
 **Organizational Decision making on the Blockchain**
 
 **Smarter Investment Vehicle for Foreign Direct Investment that allows for decentralised immutable governence.**
@@ -9,3 +11,4 @@
 **API Structures are changeable so development always has to continue to a new code base.**
 
 **Local Ethereum node, calling through a desktop application becase it's more secure.**
+
