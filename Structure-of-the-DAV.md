@@ -2,7 +2,7 @@
 
 Uses and functions of the Initial DAV contact
 
-Funding Objectives
+**Funding Objectives**
 
 ```struct FundingObjective {```
  ```uint amount; - Amount that the DAV is planning to raise.```
@@ -13,7 +13,7 @@ Funding Objectives
 This function allows users to see the amount a DAV is planning to raise and the amount of stock that a DAV is offering. It also allows users to see why the specific company is seeking funds.order-matching mechanism inside the contract). Delegation would also exist Liquid Democracy-style, generalising the concept of a "board of directors".” -- https://github.com/ethereum/wiki/wiki/White-Paper#financial-derivatives-and-stable-value-currencies
 
 
-Debts of the company (DAV)
+**Debts of the company (DAV)**
 
  ``struct OutstandingDebts {``
         ``bool hasDebt; - Yes/No value to see if company has any debt value``
@@ -25,7 +25,7 @@ Debts of the company (DAV)
 
 This function of the DAV allows users to see if the specific company holds any debt on a relative time ratio and if so, what the interest rate is on a specific debt. Liabilities in data form help to understand how an organization is doing in relation to profit value.
 
-Domicile ( Location of the DAV)
+**Domicile ( Location of the DAV)**
 
 ``struct Domicile {``
        ``bytes32 country; - Country that the DAV will be operating in.``
@@ -37,7 +37,7 @@ Domicile ( Location of the DAV)
 
 This function of the DAV allows investors to see what country the DAV will be operating in from state and city and even coordinates. This helps accurately assess legal implications and for users to selectively understand where and how a company is operating and if there is any risk involved.
 
-Is the company an Incorporated / Legal Entity?
+**Is the company an Incorporated / Legal Entity?**
 
  ` struct LegalEntity { (`
         `bool isLegal; - Yes/No if it’s a registered legal entity.`
@@ -46,7 +46,7 @@ Is the company an Incorporated / Legal Entity?
 
 This function of the DAV contract allows investors to see if the company is incorporated or not. This helps in risk assessment. Both incorporated and unincorporated entities will be allowed, but it is up to the DAV to ensure they adhere to domiciled regulations.
 
-DAV Director Names and Profile.
+**DAV Director Names and Profile.**
 
 `struct Director {`
         `address director; - Ethereum address of the director of the venture`
@@ -56,7 +56,7 @@ DAV Director Names and Profile.
 
 Director name is associated with the owner of the DAV, this method shows the investor the legal name of the DAV owner and some ulterior information such as information about the user that is issuing the DAV. The ethereum address of the Director will also be associated with the DAV since the director will be issuing the initial contract.
 
-DAV Revenue.
+**DAV Revenue.**
 
 `  struct Revenue {`
         `bytes32 period; - Period of time revenue has occurred.`
@@ -69,7 +69,7 @@ DAV Revenue.
 This method of the DAV smart contract shows the revenue over a period of time that the DAV has accumulated this gives investors an idea of the revenues of the business over a period of time and in a relatable currency denomination. This can be a normal currency value or it can be valued in an ethereum or Bitcoin equivalent.
 
 
-Gross Profit of the DAV.    
+**Gross Profit of the DAV.**    
 
 `struct GrossProfit {`
         `bytes32 period; - Period of time that gross profit has occurred.`
@@ -81,12 +81,12 @@ Gross Profit of the DAV.
 
 This method of the DAV contract shows gross profit so it allows investors so see specific reports of a company's gross profit along with the month and year published along with a denomination of value that can either be similar or comparable to other methods such as revenue.
 
-Intellectual Property. (Owned by the DAV/Company).
+**Intellectual Property. (Owned by the DAV/Company).**
 
 struct IntellectualProperty {
    ed by the holder and any specific voting rights that go along side the user and the DAV.
 
-Bids by Users of the Venture Equity.
+**Bids by Users of the Venture Equity.**
 
 `struct Bid {`
         `address bidder; - Ethereum address of the bidder on the venture.`
@@ -97,7 +97,7 @@ Bids by Users of the Venture Equity.
 This method of the DAV shows the buy orders of particular investors. Users have to have an escrow amount held in ethereum to buy the stock at a particular price. The date and specific bid is also correlated to the blockchain and thus the network.
 
 
-Shareholder Value.
+**Shareholder Value.**
 
 `struct Shareholder {`
         `address shareholder; - Specific shareholder address linked to the DAV (Shareholders ethereum Address).`
