@@ -12,3 +12,5 @@
 
 **Local Ethereum node, calling through a desktop application becase it's more secure.**
 
+**Network effect gained through conceptual developments and iterations in a transparent forum.**
+
