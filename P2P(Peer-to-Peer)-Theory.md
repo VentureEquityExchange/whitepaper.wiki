@@ -4,7 +4,7 @@ Peer-to-peer (P2P) computing or networking is a distributed application architec
 
 **Architecture of Nodes and the Network Effect.**
 
-In data communication, a physical network node may either be a data communication equipment (DCE) such as a modem, hub, bridge or switch; or a data terminal equipment (DTE) such as a digital telephone handset, a printer or a host computer, for example a router, a workstation or a server. Through the use of the node, derivative network information is spread through a network effect of (nodes) this gives all data relatable to the first set of transpired data(blockchain). This is the conception of the decentralized network. 
+In data communication, a physical network node may either be a data communication equipment (DCE) such as a modem, hub, bridge or switch; or a data terminal equipment (DTE) such as a digital telephone handset, a printer or a host computer, for example a router, a workstation or a server. Through the use of the node, derivative network information is spread through a network effect of (nodes) this gives all data relatable information to the first set of transpired data(blockchain). This is the conception of the decentralized network. 
 
 **Data as a Concept on a Storage p2p System.**
 
