@@ -14,4 +14,5 @@
 - [Shareholders](https://gist.github.com/Ryanmtate/ce1459707f86264e0cb3#file-shareholders-sol)
 - [Directors](https://gist.github.com/Ryanmtate/ce1459707f86264e0cb3#file-directors-sol)
 - [Vesting Schedule](https://gist.github.com/Ryanmtate/ce1459707f86264e0cb3#file-vesting-sol)
+- [Voting](https://gist.github.com/Ryanmtate/ce1459707f86264e0cb3#file-voting-sol)
 - [Financial Statements]()
