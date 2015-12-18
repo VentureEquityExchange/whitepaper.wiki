@@ -9,7 +9,7 @@
 
 ### Middleware Contracts Examples
 - [Bylaws](https://gist.github.com/Ryanmtate/ce1459707f86264e0cb3#file-bylaws-sol)
-- [Directorate](https://gist.github.com/Ryanmtate/ce1459707f86264e0cb3#file-exchange-sol)
+- [Directorate](https://gist.github.com/Ryanmtate/ce1459707f86264e0cb3#file-directorate-sol)
 - [Exchange](https://gist.github.com/Ryanmtate/ce1459707f86264e0cb3#file-exchange-sol)
 - [Shareholders](https://gist.github.com/Ryanmtate/ce1459707f86264e0cb3#file-shareholders-sol)
 - [Directors](https://gist.github.com/Ryanmtate/ce1459707f86264e0cb3#file-directors-sol)
