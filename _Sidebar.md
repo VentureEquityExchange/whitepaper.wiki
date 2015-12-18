@@ -11,6 +11,7 @@
 - [Contract Example](https://gist.github.com/Ryanmtate/ce1459707f86264e0cb3#file-exchange-sol)
 
 ### Middleware Contract Examples
+- [Overview](https://github.com/VentureEquityExchange/whitepaper/wiki/Library-&-Contract-Services-(Extensible-Middleware-Services))
 - [Bylaws](https://gist.github.com/Ryanmtate/ce1459707f86264e0cb3#file-bylaws-sol)
 - [Directorate](https://gist.github.com/Ryanmtate/ce1459707f86264e0cb3#file-directorate-sol)
 - [Exchange](https://gist.github.com/Ryanmtate/ce1459707f86264e0cb3#file-exchange-sol)
