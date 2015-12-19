@@ -16,3 +16,4 @@ Public APIs
 Information Aggregators
 
 
+How does middleware interact with other contracts and services: How we can extend contracts using middleware
