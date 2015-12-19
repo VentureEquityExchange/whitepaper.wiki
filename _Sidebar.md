@@ -1,9 +1,11 @@
 ### Venture Equity Exchange
 - [Abstract](https://github.com/VentureEquityExchange/whitepaper/wiki/abstract)
-- [Motivation](https://github.com/VentureEquityExchange/whitepaper/wiki/Motivations-and-Game-Theory)
 
 ### Decentralized Autonomous Exchanges (DAEs)
 - [Overview](https://github.com/VentureEquityExchange/whitepaper/wiki/Decentralized-Autonomous-Exchanges-(DAEs))
+- [Order Submission](https://github.com/VentureEquityExchange/whitepaper/wiki/Decentralized-Autonomous-Exchanges-(DAEs))
+- [Order Matching](https://github.com/VentureEquityExchange/whitepaper/wiki/Decentralized-Autonomous-Exchanges-(DAEs))
+- [Order Clearing & Settlement](https://github.com/VentureEquityExchange/whitepaper/wiki/Decentralized-Autonomous-Exchanges-(DAEs))
 - [Contract Example](https://gist.github.com/Ryanmtate/ce1459707f86264e0cb3#file-exchange-sol)
 
 
