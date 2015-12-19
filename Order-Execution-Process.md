@@ -4,11 +4,13 @@
 
 When an order is submitted, the order is first processed by a validator function. This function checks whether the submitted bid or ask order is valid based on if the order contains a valid seller or buyer Ethereum address, the share amount and price is greater than zero, and if the seller holds the proper number of shares or the buyer has the Ether balance to cover the order.
 
-Once validated, the bid/ask order is compared against the pool of outstanding orders and is determined "in" or "out of the market".
+Once validated, the bid/ask order is compared against the pool of outstanding orders. For example, if the the bid order is greater than or equal to the minimum ask order, the bid order is considered "in the market". Likewise, if the ask order is less than or equal to the maximum bid order, the ask order is considered "in the market". 
 
-If the share price is in the market, the order is matched with the order that maximizes the quantity available to execute the order.
+Otherwise, if these conditions are untrue, the orders are considered "out of the market" and the orders are placed as open orders.
 
-`
+Orders are executed with the open order that maximizes the quantity available to execute the order.
+
+```
 Example:
 
 Alice first submits an ask order of 100 shares at 5 per share. There are no open bids to compare the ask to, so it is not in the market, and therefore is placed into the open ask pool.
@@ -17,8 +19,7 @@ Bob submits a bid order of 50 shares at 6 per share. Bob's order is compared to 
 
 Bob's order is cleared at the available ask price of 5 and his entire order of 50 shares is cleared. Alice's ask order, is left outstanding with a reduced amount of shares available equal to 50 at 5 per share.
 
-
-`
+```
 
 
 ***
