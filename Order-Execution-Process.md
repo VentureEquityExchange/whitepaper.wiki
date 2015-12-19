@@ -17,7 +17,7 @@ _Alice first submits an ask order of 100 shares at 5 per share. There are no ope
 
 _Bob submits a bid order of 50 shares at 6 per share. Bob's order is compared to Alice's open ask order, and it is determined that 5 <= 6, therefore the Bob's order is "in the market"._
 
-_Bob's order is cleared at the available ask price of 5 and his entire order of 50 shares is cleared. Alice's ask order, is left outstanding with a reduced amount of shares available equal to 50 at 5 per share._
+_Bob's order is cleared at the available ask price of 5 and his entire order of 50 shares is cleared. Alice's ask order is left outstanding with a reduced amount of shares available equal to 50 shares at 5 per share._
 
 
 
