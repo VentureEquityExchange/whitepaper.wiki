@@ -3,8 +3,10 @@
 **Submitting a Bid Order**
 
 - Bidder submits the number of shares desired for purchase and the price per share to the DAE
+- Bidder account balance is verified to ensure the bidder can cover the order.
 - Bid order value is calculated by price*shares
 - The Bidder sends the total order value to the DAE, which hold the funds in escrow to cover the bid
+
 
 
 ***
