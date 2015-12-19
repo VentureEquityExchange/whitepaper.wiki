@@ -1,5 +1,9 @@
 ### Decentralized Autonomous Ventures (DAVs) Compared to Limited Partnerships (LPs)
 
+
+
+
+
 Features of LP
 - Limited liability of partners: partners are not liable for the actions of the agents' (General Partners) decision making.
 - partners liability is only extended to the amount of the partners equity ownership in the fund; in other words, personal assets of partners cannot be held liable.
