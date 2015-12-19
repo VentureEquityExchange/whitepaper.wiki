@@ -1,9 +1,11 @@
 ### Decentralized Autonomous Exchanges (DAEs) | Order Execution Process
 
 
+**Order Execution**
+
 Once submitted, the order is processed by a validator function that checks if it contains a seller or buyer Ethereum address, that the share amount and price is greater than zero, and that the seller holds the proper number of shares or the buyer has the Ether balance to cover the order.
 
-Open orders than become invalid based on the above criteria are removed from the listings.
+Open orders than become invalid based on the above criteria are removed from the listings. All valid orders are publicly listed in the exchange.
 
 Once validated, the bid/ask order is compared against the pool of outstanding orders. For example, if the the bid order is greater than or equal to the minimum ask order, the bid order is considered "in the market". Likewise, if the ask order is less than or equal to the maximum bid order, the ask order is considered "in the market". 
 
@@ -20,26 +22,11 @@ _Bob submits a bid order of 50 shares at 6 per share. Bob's order is compared to
 
 _Bob's order is cleared at the available ask price of 5 and his entire order of 50 shares is cleared. Alice's ask order is left outstanding with a reduced amount of shares available equal to 50 shares at 5 per share._
 
-***
-## Good Info in processing
-
-
-
-All Ask Orders are outstanding until a matching Bid Order completes the transaction, or the shareholder removes the Ask Order from his/her dashboard.
-
-All open Ask Orders are publicly listed.
-
-Only investors who have sufficient Ether amounts in their account wallet may submit a Bid Order. If the amount of Ether in their wallet falls below the amount of the Bid Order, then the order is cancelled and removed from listing.
-
-All Bid Orders are outstanding until a matching Ask Order completes the transaction, or the investor removes the Bid Order.
-
-The exchange includes the transaction hashes of the transaction that sent the shares and the transaction that sent the Ether. These transactions may be inspected on the Ethereum Blockchain.
+The execution includes the transaction hashes of the transaction that sent the shares and the transaction that sent the Ether. These transactions may be inspected on the Ethereum Blockchain. Shareholders may lookup their shares to ensure the appropriate changes are reflected in his/her account.
 
 **Impact of the Transaction on the Company’s Market Valuation**
 
 The Market Valuation of the company fluctuates when a transaction occurs. The ask price per share and the number of shares transacted are used to calculate a new weighted average price per share for the company.
 
 The new weighted average price per share is applied to all outstanding shares. The number of total outstanding shares multiplied by the weighted average price per share is the market valuation for the company.
-
-
 
