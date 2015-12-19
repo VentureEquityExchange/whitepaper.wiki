@@ -3,7 +3,7 @@
 
 ### Decentralized Autonomous Exchanges (DAEs)
 - [Overview](https://github.com/VentureEquityExchange/whitepaper/wiki/Decentralized-Autonomous-Exchanges-(DAEs))
-- [Order Submission](https://github.com/VentureEquityExchange/whitepaper/wiki/DAE-Order-Submission)
+- [Order Submission](https://github.com/VentureEquityExchange/whitepaper/wiki/Bid-Ask-Order-Submission)
 - [Order Matching](https://github.com/VentureEquityExchange/whitepaper/wiki/DAE-Order-Matching)
 - [Order Clearing & Settlement](https://github.com/VentureEquityExchange/whitepaper/wiki/DAE-Order-Clearing-and-Settlement)
 - [Contract Example](https://github.com/VentureEquityExchange/Decentralized-Autonomous-Venture/blob/master/Exchange.sol)
