@@ -9,7 +9,7 @@
 
 ### Decentralized Autonomous Ventures (DAVs)
 - [Overview](https://github.com/VentureEquityExchange/whitepaper/wiki/Decentralized-Autonomous-Ventures-(DAVs))
-- [Anatomy of a DAV](https://github.com/VentureEquityExchange/whitepaper/wiki/Decentralized-Autonomous-Ventures-(DAVs)-%7C-Anatomy)
+- [Anatomy of a DAV](https://github.com/VentureEquityExchange/whitepaper/wiki/Anatomy-of-a-Decentralized-Autonomous-Venture)
 - [Contract Example](https://github.com/VentureEquityExchange/Decentralized-Autonomous-Venture)
 
 
