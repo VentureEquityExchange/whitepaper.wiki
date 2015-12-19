@@ -30,5 +30,5 @@ The market valuation of the venture is determined based on a weighted average sh
 
 _Example:_
 
-_Alice holds 90 shares at 5 per share and Bob holds 10 shares at 8 per share. The total shares issued is equal to 100. The weighted average market valuation of the venture is equal to (.9)(5)+(.1)(8)*100 = 530; and the weighted-average share price is equal to 5.3._
+_Alice holds 90 shares at 5 per share and Bob holds 10 shares at 8 per share. The total shares issued is equal to 100. The weighted average market valuation of the venture is equal to ((.9)(5)+(.1)(8))*100 = 530; and the weighted-average share price is equal to 5.3._
 
