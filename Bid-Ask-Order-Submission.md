@@ -1,8 +1,16 @@
 ### Decentralized Autonomous Exchanges (DAEs) | Bid/Ask Order Submission
 
-**Buying and Selling Options**
+**Submitting a Bid Order**
 
-Users can buy and sell Venture equity through a decentralized autonomous exchange. This allows users to purchase equity from other users and sell equity to other users on the ethereum network acting like a typical stock exchange. Fees from the issuance of equity are collected by ventureequity.exchange via smart contract, ensuring a portion of the funds raised are sent to ventureequity.exchange.
+- Bidder submits the number of shares desired for purchase and the price per share to the DAE
+- Bid order value is calculated by price*shares
+- The Bidder sends the total order value to the DAE, which hold the funds in escrow to cover the bid
+-
+
+
+***
+### Old info
+
 
 **Selling Shares by Submitting an Ask Order**
 
