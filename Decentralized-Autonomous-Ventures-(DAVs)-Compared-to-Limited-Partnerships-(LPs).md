@@ -18,7 +18,7 @@ Since limited partners are not allowed to take part in management, general partn
 
 For many funds the tasks above still involve the use of a rolodex and a desk phone. DAVs provide a way to streamline these processes for investment managers and some cases automate them entirely. [Need to expand on this]
 
-In most jurisdictions limited partnerships are a form of 'flow-through entity', meaning that their tax liabilities flow through to the individual partners. As a result, the limited partnership does not have to file with local tax authorities. This reduces the complexity of limited partnerships significantly relative to corporations and makes them an ideal model for a DAV.
+In most jurisdictions limited partnerships are a form of 'flow-through entity', meaning that their tax liabilities flow through to the individual partners. As a result, the limited partnership does not have to file with local tax authorities. This reduces the complexity of limited partnerships significantly relative to corporations and makes them ideal for exploring the potential of DAVs.
 
 Operational Responsibilities of LP
 - Percentage ownerships
