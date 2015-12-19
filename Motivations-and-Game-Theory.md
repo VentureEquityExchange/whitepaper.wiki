@@ -2,10 +2,36 @@
 
 **A)	Why Decentralized Autonomous Ventures? **
 
-Over the past several decades, economists, business strategists, and political thinkers alike have all grappled with the nature of the firm and the myriad ways in which the modern corporation and its stakeholders (employees, management, shareholders, and customers) have failed to optimize relationships among themselves.   Insights from game theory, a subset of economics which mathematically models the conflict and cooperation between intelligent rational decision makers demonstrates that structures do matter, and that existing corporate structures may not allow for optimal relationships among constituents of a corporation without the presences of potentially coercive third party (i.e the government) to enforce good behavior.
+Over the past several decades, economists, business strategists, and legal theorists alike have all grappled with the nature of the firm and the myriad ways in which the modern corporation and its stakeholders (employees, management, shareholders, and customers) have failed to optimize relationships amongst themselves.  Insights from game theory, a subset of economics which mathematically models the conflict and cooperation between intelligent, rational decision makers, demonstrates that architecture does matter, and that existing corporate structures may not be capable of guiding the best outcomes for both corporate stakeholders and for society at-large. 
+
+To illustrate how existing corporate governance falls short, let us consider one of the most persistent phenomena that plagues shareholders of publically listed businesses today: creative accounting (i.e managerial manipulation of a company’s quarterly financial statements in order to obfuscate the fair market value of a firm). Public companies hire external auditor tasked with the job of providing fair and balanced reporting of a firm’s financial condition; as the Enron scandal of 2001 demonstrated, auditors and management may choose to collude in order to misrepresent the company’s true condition during a given ‘bad’ year. Game theorists and legal experts have modeled the manager and auditor decision process as follows:
 
 
-Decentralized Autonomous Ventures are programmed.
+In formal game theoretic language, let  represent the strategy space for the manager, )  while the manager’s payoff structure for all strategy profiles, si =(played. while   represents a good company outcome in which telling the truth dominates all other strategies. In case of a bad company outcome,   lying may become  a dominant strategy if the probability  that an auditor will collude with management is high enough. 
+
+ 	For the full technical write up of the extensive form game of the auditing process, and for a demonstration of how evolutionary stable outcomes often favor cheating in auditing, you can read Abigail Brown’s work on the literature.  To summarize her argument: a manager with perfect information will typically compile records of its company’s financials to present to the auditor, and must decide whether to offer truthful or untruthful statements.  The manager must consider the strategic decisions of the auditor.  As auditing process is sequential, that is repeated on a quarter-by-quarter basis, the manager knows that auditors have an incentivize to collude, especially if that company represents a large segment of their business. Low transparency due to poor technology increases the incentives for managers and auditors alike to engage in collusion, obfuscating company financials in a given ‘bad year.’
+
+
+
+	Blockchain technology enables objective, automated auditing reports, and places a constraint on the type of behavior outlined above. In terms of how auditing works with a DAV, organizations on a platform will have time-stamps of all their debits, credits and expenditures, allowing verification by the network itself. Fortune 500 companies recognize the ability of Blockchain to power objective, automated auditing reports and already big four accountancy firms such as Deloitte have poured massive R&D resources into developing Blockchain infrastructure for major clients. We have already developed contracts for International Financial Reporting Standards. By employing a DAV model and its associated technology, a firm signals to investors that it follows a set of rigorous accountancy standards. 
+
+
+We believe that Blockchain architecture can go beyond simply automating corporate back-office functions; building upon the legal theory of Harvard Professors Lawrence Lessig, who has famously stated that ‘code is law,’ we believe that through code we can readjust the strategic landscape of actors to optimize outcomes. This is why VEX is working with a number of individuals in the space to build the infrastructure for a new corporate model: the Decentralized Autonomous Venture. We will work with game theorists to address a number of issues in legacy corporate structure.  For example, we can conceivably prevent hostile takeovers from transpiring by writing smart contracts that places limits on shareholder ownership so that no one market participant can posses < 50%. 
+
+	
+
+Ultimately we see the DAV as the epitomic corporate structure for an emerging global, digital world. 
+We believe that by enabling ventures to automate auditing and streamline corporate governance, the Decentralized Autonomous Venture will enable flows of cross-border direct investment. 
+
+
+
+
+
+
+
+
+
+
 
 **Why Decentralized Autonomous Exchanges?**
 
