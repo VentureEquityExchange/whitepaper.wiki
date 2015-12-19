@@ -1,5 +1,6 @@
 ### Venture Equity Exchange
 - [Abstract](https://github.com/VentureEquityExchange/whitepaper/wiki/abstract)
+- [Motivation](https://github.com/VentureEquityExchange/whitepaper/wiki/Motivations-and-Game-Theory)
 
 ### Decentralized Autonomous Ventures (DAVs)
 - [Overview](https://github.com/VentureEquityExchange/whitepaper/wiki/Decentralized-Autonomous-Ventures-(DAVs))
