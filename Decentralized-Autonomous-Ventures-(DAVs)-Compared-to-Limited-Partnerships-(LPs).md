@@ -1,13 +1,24 @@
 ### Decentralized Autonomous Ventures (DAVs) Compared to Limited Partnerships (LPs)
 
+In the context of private equity a partnership is simply an investment vehicle whose goal is to generate profit for its partners. Unlike a general partnership, a limited partnership distinguishes between partners who take an active role in day-to-day operations and those who solely provide capital. Investors in this second category are called 'limited partners' and are only liable for the actions of the partnership up to the capital they have contributed. This feature of limited partnerships have understandably made them very popular for private fundraising.
 
+Since limited partners are not allowed to take part in management, general partners take on a substantial amount of responsibility. Some of the broad responsibilities with respect to a given fund include:
 
+- Determining the structure of the fund (open, closed, etc)
+- Deciding on the general strategy for the fund and the types of investments it will make
+- Estimating the size needed for the fund to be successful given its strategy
+- Assessing the fit of limited partners interested in the fund (counter-party risk)
+- Setting the terms of the agreements (bylaws) governing the partners including percentage ownership
+- Assessing the quality of investment opportunities with often limited information
+- Coordinating limited partners to obtain the funds necessary to invest in a timely manner (capital calls)
+- Distributing timely and accurate information to limited partners on the fund's performance
+- Addressing any and all questions and concerns limited partners have in a timely manner
+- Replacing limited partners if a limited partner leaves the fund (for open funds)
+- Distributing any and all profits in a timely manner
 
+For many funds the tasks above still involve the use of a rolodex and a desk phone. DAVs provide a way to streamline these processes for investment managers and some cases automate them entirely. [Need to expand on this]
 
-Features of LP
-- Limited liability of partners: partners are not liable for the actions of the agents' (General Partners) decision making.
-- partners liability is only extended to the amount of the partners equity ownership in the fund; in other words, personal assets of partners cannot be held liable.
-- The tax liabilities of the LP flow through to the individual partners; therefore the LP itself does not have to file with local tax authorities in certain jurisdictions, like the US, Canada, UK (common wealth laws).
+In most jurisdictions limited partnerships are a form of 'flow-through entity', meaning that their tax liabilities flow through to the individual partners. As a result, the limited partnership does not have to file with local tax authorities. This reduces the complexity of limited partnerships significantly relative to corporations and makes them an ideal model for a DAV.
 
 Operational Responsibilities of LP
 - Percentage ownerships
