@@ -1,5 +1,6 @@
 ### Decentralized Autonomous Exchanges (DAEs) | Overview
 
+
 _'Decentralized Autonomous Exchanges' (DAEs) are Turing-complete contractual settlement entities in which financial transactions, such as the buying and selling of equity ownership in DAVs, are executed and cleared on the decentralized Ethereum consensus computing network._
 
 Venture Equity Exchange's trading desk platform allows for streamlined execution of bids/asks. End users submit orders directly into the exchange bypassing brokers, federated entry points, or extraneous fees of any kind. The decentralized blockchain gives anyone total transparency of outstanding share quantities, and bid/ask processing. While the market makers of the past took spreads as compensation for matching orders, VEX Trading Desk mitigates the spread benefiting both the Buyer and Seller equally. Trade settlement is automated as shares and currency are adjusting accordingly upon processing of the order.   
