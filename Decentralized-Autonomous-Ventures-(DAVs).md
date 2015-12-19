@@ -5,7 +5,7 @@ _‘Decentralized Autonomous Ventures’ (DAVs) are entities in which stakeholde
 ***
 **Context of Financial Markets**
 
-What the Limited Partnership (LP) did for private equity today might be what the Decentralized Autonomous Venture (DAV) does for private equity tomorrow.
+What the Limited Partnership (LP) did for private equity today will be what the Decentralized Autonomous Venture (DAV) does for private equity tomorrow.
 
 In the context of historical perspectives on private capital flows, it is quite imaginable to foresee another large increase in private capital flows in confluence with disrupting technology; especially decentralized autonomous services.
 
