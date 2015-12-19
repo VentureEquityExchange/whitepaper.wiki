@@ -26,7 +26,7 @@ The execution includes the transaction hashes of the transaction that sent the s
 
 **Impact of the Transaction on the Venture's Market Valuation**
 
-The market valuation of the venture is determined based on a weighted average share price. When an order clears the market, the shareholders account reflects the price in which they purchased the shares held. The weighted average of the price and shares held is used to determine the weight-average market valuation of the venture.
+The market valuation of the venture is determined based on a weighted average share price. When an order clears the market, the shareholders' account reflects the price in which they purchased the shares.
 
 _Example:_
 
