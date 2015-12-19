@@ -3,6 +3,8 @@
 
 Once submitted, the order is processed by a validator function that checks if it contains a seller or buyer Ethereum address, that the share amount and price is greater than zero, and that the seller holds the proper number of shares or the buyer has the Ether balance to cover the order.
 
+Open orders than become invalid based on the above criteria are removed from the listings.
+
 Once validated, the bid/ask order is compared against the pool of outstanding orders. For example, if the the bid order is greater than or equal to the minimum ask order, the bid order is considered "in the market". Likewise, if the ask order is less than or equal to the maximum bid order, the ask order is considered "in the market". 
 
 Otherwise, if these conditions are untrue, the orders are considered "out of the market" and the orders are placed as open orders.
@@ -21,12 +23,7 @@ _Bob's order is cleared at the available ask price of 5 and his entire order of 
 ***
 ## Good Info in processing
 
-Only shareholders who own the asset in their account wallet may submit an Ask Order.
-An Ask Order consists of the number of shares the shareholder would like to sell and the price per share the shareholder is requesting.
 
-The Decentralized Autonomous Exchange (DAE) verifies if the shareholder holds the correct quantity of the shares before any Ask Order is accepted.
-
-The Ask Order is valid as long as the shareholder maintains the quantity of the shares is his/her account. If the shareholder does not hold the correct quantity of shares provided in the Ask Order, then the order is cancelled and removed from listing.
 
 All Ask Orders are outstanding until a matching Bid Order completes the transaction, or the shareholder removes the Ask Order from his/her dashboard.
 
