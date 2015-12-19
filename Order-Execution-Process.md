@@ -1,6 +1,5 @@
 ### Decentralized Autonomous Exchanges (DAEs) | Order Execution Process
 
-**Submitting an Order**
 
 Once submitted, the order is processed by a validator function that checks if it contains a seller or buyer Ethereum address, that the share amount and price is greater than zero, and that the seller holds the proper number of shares or the buyer has the Ether balance to cover the order.
 
