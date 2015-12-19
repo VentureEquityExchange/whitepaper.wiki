@@ -24,7 +24,7 @@ _Bob's order is cleared at the available ask price of 5 and his entire order of 
 
 The execution includes the transaction hashes of the transaction that sent the shares and the transaction that sent the Ether. These transactions may be inspected on the Ethereum Blockchain. Shareholders may lookup their shares to ensure the appropriate changes are reflected in his/her account.
 
-**Impact of the Transaction on the Company’s Market Valuation**
+**Impact of the Transaction on the Venture's Market Valuation**
 
 The market valuation of the venture is determined based on a weighted average share price. When an order clears the market, the shareholders account reflects the price in which they purchased the shares held. The weighted average of the price and shares held is used to determine the weight-average market valuation of the venture.
 
