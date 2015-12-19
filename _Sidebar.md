@@ -12,11 +12,11 @@
 
 ### Middleware Contract Examples
 - [Overview](https://github.com/VentureEquityExchange/whitepaper/wiki/Library-&-Contract-Services-(Extensible-Middleware-Services))
-- [Bylaws](https://gist.github.com/Ryanmtate/ce1459707f86264e0cb3#file-bylaws-sol)
-- [Directorate](https://gist.github.com/Ryanmtate/ce1459707f86264e0cb3#file-directorate-sol)
-- [Exchange](https://gist.github.com/Ryanmtate/ce1459707f86264e0cb3#file-exchange-sol)
-- [Shareholders](https://gist.github.com/Ryanmtate/ce1459707f86264e0cb3#file-shareholders-sol)
-- [Directors](https://gist.github.com/Ryanmtate/ce1459707f86264e0cb3#file-directors-sol)
-- [Vesting Schedule](https://gist.github.com/Ryanmtate/ce1459707f86264e0cb3#file-vesting-sol)
-- [Voting](https://gist.github.com/Ryanmtate/ce1459707f86264e0cb3#file-voting-sol)
+- [Bylaws](https://github.com/VentureEquityExchange/Decentralized-Autonomous-Venture/blob/master/Bylaws.sol)
+- [Directorate](https://github.com/VentureEquityExchange/Decentralized-Autonomous-Venture/blob/master/Directorate.sol)
+- [Exchange](https://github.com/VentureEquityExchange/Decentralized-Autonomous-Venture/blob/master/Exchange.sol)
+- [Shareholders](https://github.com/VentureEquityExchange/Decentralized-Autonomous-Venture/blob/master/Shareholders.sol)
+- [Directors](https://github.com/VentureEquityExchange/Decentralized-Autonomous-Venture/blob/master/Directors.sol)
+- [Vesting Schedule](https://github.com/VentureEquityExchange/Decentralized-Autonomous-Venture/blob/master/Vesting.sol)
+- [Voting](https://github.com/VentureEquityExchange/Decentralized-Autonomous-Venture/blob/master/Voting.sol)
 - [Financial Statements]()
