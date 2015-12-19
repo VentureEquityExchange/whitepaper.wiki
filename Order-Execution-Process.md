@@ -2,7 +2,7 @@
 
 **Submitting an Order**
 
-When an order is submitted, the order is first processed by a validator function. This function checks whether the submitted bid or ask order is valid based on if the order contains a valid seller or buyer Ethereum address, the share amount and price is greater than zero, and if the seller holds the proper number of shares or the buyer has the Ether balance to cover the order.
+Once submitted, the order is processed by a validator function that checks if it contains a valid seller or buyer Ethereum address, that the share amount and price is greater than zero, and that the seller holds the proper number of shares or the buyer has the Ether balance to cover the order.
 
 Once validated, the bid/ask order is compared against the pool of outstanding orders. For example, if the the bid order is greater than or equal to the minimum ask order, the bid order is considered "in the market". Likewise, if the ask order is less than or equal to the maximum bid order, the ask order is considered "in the market". 
 
