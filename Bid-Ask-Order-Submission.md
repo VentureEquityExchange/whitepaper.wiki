@@ -5,7 +5,6 @@
 - Bidder submits the number of shares desired for purchase and the price per share to the DAE
 - Bid order value is calculated by price*shares
 - The Bidder sends the total order value to the DAE, which hold the funds in escrow to cover the bid
--
 
 
 ***
