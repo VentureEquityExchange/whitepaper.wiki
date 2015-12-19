@@ -8,7 +8,7 @@ Once validated, the bid/ask order is compared against the pool of outstanding or
 
 Otherwise, if these conditions are untrue, the orders are considered "out of the market" and the orders are placed as open orders.
 
-Orders are executed with the open order that maximizes the quantity available to execute the order.
+Orders are matched and executed according to the open bid/ask that maximizes the quantity of shares exchanged. In the future, the matching algorithm used will be based a best spread recursive function.
 
 
 _Example:_
