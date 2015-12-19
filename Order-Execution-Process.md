@@ -26,7 +26,9 @@ The execution includes the transaction hashes of the transaction that sent the s
 
 **Impact of the Transaction on the Company’s Market Valuation**
 
-The Market Valuation of the company fluctuates when a transaction occurs. The ask price per share and the number of shares transacted are used to calculate a new weighted average price per share for the company.
+The market valuation of the venture is determined based on a weighted average share price. When an order clears the market, the shareholders account reflects the price in which they purchased the shares held. The weighted average of the price and shares held is used to determine the weight-average market valuation of the venture.
 
-The new weighted average price per share is applied to all outstanding shares. The number of total outstanding shares multiplied by the weighted average price per share is the market valuation for the company.
+_Example:_
+
+_Alice holds 90 shares at 5 per share and Bob holds 10 shares at 8 per share. The total shares issued is equal to 100. The weighted average market valuation of the venture is equal to (.9)(5)+(.1)(8)*100 = 530; and the weighted-average share price is equal to 5.3._
 
