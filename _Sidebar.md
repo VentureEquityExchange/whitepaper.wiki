@@ -13,6 +13,9 @@
 - [Anatomy of a DAV](https://github.com/VentureEquityExchange/whitepaper/wiki/Anatomy-of-a-Decentralized-Autonomous-Venture)
 - [Contract Example](https://github.com/VentureEquityExchange/Decentralized-Autonomous-Venture)
 
+### Desktop Applications
+- [Directorate](https://github.com/VentureEquityExchange/DIRECTORATE)
+- [Trade Desk](https://github.com/VentureEquityExchange/TRADE-DESK)
 
 ### Middleware Contract Examples
 - [Overview](https://github.com/VentureEquityExchange/whitepaper/wiki/Library-&-Contract-Services-(Extensible-Middleware-Services))
