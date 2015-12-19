@@ -11,7 +11,7 @@ Since limited partners are not allowed to take part in management, general partn
 - Setting the terms of the agreements (bylaws) governing the partners including percentage ownership
 - Assessing the quality of investment opportunities with often limited information
 - Coordinating limited partners to obtain the funds necessary to invest in a timely manner (capital calls)
-- Distributing timely and accurate information to limited partners on the fund's performance
+- Providing timely and accurate information to limited partners on the fund's performance
 - Addressing any and all questions and concerns limited partners have in a timely manner
 - Replacing limited partners if a limited partner leaves the fund (for open funds)
 - Distributing any and all profits in a timely manner
