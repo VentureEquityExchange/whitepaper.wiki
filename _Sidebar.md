@@ -9,8 +9,8 @@
 
 ### Decentralized Autonomous Ventures (DAVs)
 - [Overview](https://github.com/VentureEquityExchange/whitepaper/wiki/Decentralized-Autonomous-Ventures-(DAVs))
-- [Anatomy of a DAV](https://github.com/VentureEquityExchange/whitepaper/wiki/Decentralized-Autonomous-Ventures-(DAVs))
-- [Contract Example](https://gist.github.com/Ryanmtate/ce1459707f86264e0cb3)
+- [Anatomy of a DAV](https://github.com/VentureEquityExchange/whitepaper/wiki/Anatomy-of-a-DAV)
+- [Contract Example](https://github.com/VentureEquityExchange/Decentralized-Autonomous-Venture)
 
 
 ### Middleware Contract Examples
