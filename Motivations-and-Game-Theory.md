@@ -10,7 +10,7 @@ Decentralized Autonomous Ventures are programmed.
 **Why Decentralized Autonomous Exchanges?**
 
 B) 
-The sub-prime lending crisis of 2007 laid bear to the entire world what both financial many knew all-along; prices in our financial markets have not been set by fair market forces of supply and demand. Instead, market is structured such that prices are artificially set by players who capitalize on information asymmetries between . 
+The sub-prime lending crisis of 2007 laid bear to the entire world what both financial many knew all-along; prices in our financial markets have not been set by fair market forces of supply and demand. Instead, market is structured such that prices are artificially set by players who capitalize on information asymmetries between broker-dealers and investors. 
 We model financial market behavior of a traditional, centralized markets as a Bayesian game, that is a game in which information about the characteristics of the other player is incomplete. The game is defined as follows: G= N,U
 
  N is the set of players.  In our game there are two players.  The first a retail investor, perhaps you me or your grandmother looking to allocate part of their 401(k) into high yielding stocks or mutual funds. The second player is one of the gatekeepers of Wall Street: either a Broker dealer, trader, or mutual fund manager. 
