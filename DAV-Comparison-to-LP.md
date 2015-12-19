@@ -1,0 +1,1 @@
+Discuss comparisons between LP and DAV
