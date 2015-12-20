@@ -2,11 +2,29 @@
 
 **Anatomy of a Decentralized Autonomous Venture**
 
+Decentralized Autonomous Ventures are comprised of a set of Turing-complete contracts, with each contract providing a functionality specific to a task. Contracts of a DAV can inherit properties and methods from other contracts, referred to as derived contracts.
 
+The most derived contract in a DAV is the 'Bylaws' contract. The Bylaws contract sets default variables that the DAV uses for internal operations. For Example:
 
-
-
-
+```
+contract Bylaws {
+   struct ByLawsConfig {
+        uint ORT;
+        uint EORT;
+        uint ORL;
+        bool equalWeighted;
+    }
+    
+    ByLawsConfig public bylaws;
+    
+    function Bylaws(){
+        bylaws.ORT = 67/100; // ORT == Ordinary Resolution Threshold; default is >67% vote
+        bylaws.EORT = 90/100; // EORT == Extra-Ordinary Resolution Threshold; default is >90% vote
+        bylaws.ORL = 5; // ORL == Open Resolution Limit; Sets the limit of open resolutions possible.
+        bylaws.equalWeighted = true; // false == shareWeighted; defaults to equalWeighted amongst directors
+    }
+}
+```
 
 
 
