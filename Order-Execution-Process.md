@@ -2,7 +2,7 @@
 
 **Overview of Exchange Algorithm**
 
-Our current model of the DAE is based on the market auction algorithm used by the Honk Kong Exchange (HKEX). The details of the algorithm can be found [here](http://www.hkex.com.hk/eng/newsconsul/mktconsul/documents/iep.pdf).
+Our current model of the DAE is based on the market auction algorithm used by the Hong Kong Exchange (HKEX). The details of the algorithm can be found [here](http://www.hkex.com.hk/eng/newsconsul/mktconsul/documents/iep.pdf).
 
 **Order Execution**
 
