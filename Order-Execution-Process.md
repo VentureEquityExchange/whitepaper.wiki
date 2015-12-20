@@ -6,15 +6,13 @@ Our current model of the DAE is based on the market auction algorithm used by th
 
 **Order Execution**
 
-Once submitted, the order is processed by a validator function that checks if it contains a seller or buyer Ethereum address, that the share amount and price is greater than zero, and that the seller holds the proper number of shares or the buyer has the Ether balance to cover the order.
 
-Open orders than become invalid based on the above criteria are removed from the listings. All valid orders are publicly listed in the exchange.
+In order for a buy or sell order to be publicly listed on an exchange, the order must meet the following criteria; Firstly,  a submitted order is processed by a validator function that checks if the order contains a seller or buyer's Ethereum address; secondly the share amount and price must be greater than zero. Finally the seller must hold the proper number of shares and the buyer must have the Ether balance to cover the order. Open orders are invalidated if they fail to meet these criteria, and are hence removed from the listings. If they do meet the criteria,all valid orders are publicly listed in the exchange.
 
-Once validated, the bid/ask order is compared against the pool of outstanding orders. For example, if the the bid order is greater than or equal to the minimum ask order, the bid order is considered "in the market". Likewise, if the ask order is less than or equal to the maximum bid order, the ask order is considered "in the market". 
 
-Otherwise, if these conditions are untrue, the orders are considered "out of the market" and the orders are placed as open orders.
+Once a bid/ask order is validated, it is compared against the entire pool of outstanding orders. If the the bid order is greater than or equal to the minimum ask order, the bid order will be considered "in the market". Likewise, if the ask order is less than or equal to the maximum bid order, the ask order is considered "in the market". If these conditions are untrue, the orders are considered "out of the market" and the orders are placed as open orders.
 
-Orders are matched and executed according to the open bid/ask that maximizes the quantity of shares exchanged. In the future, the matching algorithm used will be based a best spread recursive function.
+Orders are matched and executed according to the open bid/ask that maximizes the quantity of shares exchanged. In the future, the matching algorithm used will follow a best spread recursive function.
 
 
 _Example:_
