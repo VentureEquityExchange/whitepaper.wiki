@@ -40,24 +40,13 @@ The Decentralized Autonomous Venture itself has a 20 byte address, which looks s
 
 `0x52138b855008953f3e59f4dbffc12057a4cce0de`
 
-Decentralized Autonomous Ventures are comprised of a set of Turing-complete contracts, with each contract providing a functionality specific to a task.
+Since the DAV has its own address, in which no director intrinsically controls, it can be setup as the so-called 'Ghost in the Machine'.
 
-Example: Venture Solidity contract
 
-```
-contract Venture {...}
-```
 
-This example, although basic, provides the basis for thinking about what a Decentralized Autonomous Venture (DAV) consists of; simply, a DAV might be a single contract. Or it might consist of set of contracts, as in the next example.
 
-Example: Venture inherits contract properties of Directed.
 
-```
-contract Directed {...}
-contract Venture is Directed {...}
-```
 
-This set of contracts is also considered a DAV; although, a fully-featured DAV is likely to consist of several contracts and make use of library contracts to extend its functionality.
 
 Example: Financial Ratios Library Contract
 ```
