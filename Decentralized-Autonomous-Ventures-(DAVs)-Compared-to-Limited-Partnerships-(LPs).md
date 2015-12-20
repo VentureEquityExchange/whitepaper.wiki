@@ -1,6 +1,6 @@
 ### Decentralized Autonomous Ventures (DAVs) Compared to Limited Partnerships (LPs)
 
-In the context of private equity a partnership is simply an investment vehicle whose goal is to generate profit for its partners. Unlike a general partnership, a limited partnership distinguishes between partners who take an active role in day-to-day operations and those who solely provide capital. Investors in this second category are called 'limited partners' and are only liable for the actions of the partnership up to the capital they have contributed. This feature of limited partnerships has understandably made them very popular for fundraising.
+In the context of private equity a partnership is simply an investment vehicle whose goal is to generate profit for its partners. Unlike a general partnership, a limited partnership distinguishes between those partners who take an active role in day-to-day operations and those who solely provide capital. Investors in this second category are called 'limited partners' and are only liable for the actions of the partnership up to the capital they have contributed. This feature of limited partnerships has understandably made them very popular for fundraising.
 
 Since limited partners are not allowed to take part in management, general partners take on a substantial amount of responsibility. Some of the broad responsibilities with respect to a given fund include:
 
