@@ -17,7 +17,7 @@
 - [Directorate](https://github.com/VentureEquityExchange/DIRECTORATE)
 - [Trade Desk](https://github.com/VentureEquityExchange/TRADE-DESK)
 
-### Middleware Contract Examples
+### Contract Examples
 - [Overview](https://github.com/VentureEquityExchange/whitepaper/wiki/Library-&-Contract-Services-(Extensible-Middleware-Services))
 - [Bylaws](https://github.com/VentureEquityExchange/Decentralized-Autonomous-Venture/blob/master/Bylaws.sol)
 - [Directorate](https://github.com/VentureEquityExchange/Decentralized-Autonomous-Venture/blob/master/Directorate.sol)
@@ -26,4 +26,3 @@
 - [Directors](https://github.com/VentureEquityExchange/Decentralized-Autonomous-Venture/blob/master/Directors.sol)
 - [Vesting Schedule](https://github.com/VentureEquityExchange/Decentralized-Autonomous-Venture/blob/master/Vesting.sol)
 - [Voting](https://github.com/VentureEquityExchange/Decentralized-Autonomous-Venture/blob/master/Voting.sol)
-- [Financial Statements]()
