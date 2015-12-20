@@ -4,3 +4,7 @@ The internet revolution has been slow to disrupt financial services as the IP an
 
 Developments in public-Private key encryption made possible the Bitcoin and Blockchain revolutions.  Public-key encryption uses a pair of keys.  The Public0key is made public and distributed widely across a network, while the private key is kept secret. 
 
+A blockchain is a public ledger of all Bitcoin transactions that have ever been executed. It is constantly growing as ‘completed’ blocks are added to it with a new set of recordings. The blocks are added to the blockchain in a linear, chronological order. Each node (computer connected to the Bitcoin network using a client that performs the task of validating and relaying transactions) gets a copy of the blockchain, which gets downloaded automatically upon joining the Bitcoin network. The blockchain has complete information about the addresses and their balances directly related from the genesis block to the most recently completed block.
+
+Read more: Blockchain Definition | Investopedia http://www.investopedia.com/terms/b/blockchain.asp#ixzz3upMKJMY7
+Follow us: Investopedia on Facebook
