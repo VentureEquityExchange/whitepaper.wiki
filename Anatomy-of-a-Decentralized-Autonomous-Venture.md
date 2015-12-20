@@ -52,24 +52,31 @@ This modifier can be applied to internal functions in which only through directo
 function issueShares() isDAV internal returns(bool){...}
 ```
 
-In the above example, the DAV is the only account that is allowed to issue shares to the market (yes, there is a contract for that too). Through democratic vote, the directors of the DAV can decide whether to issue shares and the DAV will call the appropriate internal function. This protects against any one director having absolute power in the DAV.
+In the above example, the DAV is the only account that is allowed to issue shares to the market (yes, there is a contract for that too). Through democratic vote, the directors of the DAV can decide whether to issue shares and the DAV will call the appropriate internal function. This protects against any one director having absolute power in the DAV by establishing permissible functions.
 ***
 
+Through contract inheritance and derivation, the main 'hub' contract of the DAV is the Directorate contract.
+
+The Directorate contracts provides public functions that build upon the individual derived contract methods. For example:
+
 ```
-import "Directors.sol";
-import "Exchange.sol";
-import "Shareholders.sol";
 import "Bylaws.sol";
+import "Shareholders.sol";
+import "Exchange.sol";
+import "Directors.sol";
 import "Voting.sol";
 import "Vesting.sol";
 
 contract Directorate is Bylaws, Shareholders, Exchange, Directors, Voting, Vesting {
     function Directorate(){}
-    
-    
+    ...
 }
 ```
 
+Directorate has access to the functions and data stored in Bylaws, Shareholders, Exchange, Directors, Voting, and Vesting. This allows Directorate's functions to be comprised of several derived contract methods, creating even more complex functions.
+
+
+***
 Example: Financial Ratios Library Contract
 ```
 library FinancialRatios {
