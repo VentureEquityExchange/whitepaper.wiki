@@ -2,7 +2,7 @@
 
 **Anatomy of a Decentralized Autonomous Venture**
 
-Decentralized Autonomous Ventures are comprised of a set of Turing-complete contracts, with each contract providing a functionality specific to a task. Contracts of a DAV can inherit properties and methods from other contracts, referred to as derived contracts.
+Decentralized Autonomous Ventures are comprised of a set of Turing-complete contracts, with each contract providing specific functionalities, such as a contract for voting functions. Contracts of a DAV can inherit properties and methods from other contracts, referred to as derived contracts.
 
 The most derived contract in a DAV is the 'Bylaws' contract. The Bylaws contract sets default variables that the DAV uses for internal operations. For Example:
 
