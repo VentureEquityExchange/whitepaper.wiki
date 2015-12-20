@@ -53,7 +53,22 @@ function issueShares() isDAV internal returns(bool){...}
 ```
 
 In the above example, the DAV is the only account that is allowed to issue shares to the market (yes, there is a contract for that too). Through democratic vote, the directors of the DAV can decide whether to issue shares and the DAV will call the appropriate internal function. This protects against any one director having absolute power in the DAV.
+***
 
+```
+import "Directors.sol";
+import "Exchange.sol";
+import "Shareholders.sol";
+import "Bylaws.sol";
+import "Voting.sol";
+import "Vesting.sol";
+
+contract Directorate is Bylaws, Shareholders, Exchange, Directors, Voting, Vesting {
+    function Directorate(){}
+    
+    
+}
+```
 
 Example: Financial Ratios Library Contract
 ```
