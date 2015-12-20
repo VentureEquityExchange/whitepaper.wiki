@@ -106,7 +106,7 @@ library SortingAlgorithms {
 contract DAV {
     function DAV(){...}
     
-    function sort(uint[] arr) public returns (uint[]){
+    function sort(uint[] arr) internal returns (uint[]){
         return SortingAlgorithms.selectionSort(arr);
     }
 }
