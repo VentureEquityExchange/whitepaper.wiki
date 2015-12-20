@@ -77,19 +77,39 @@ Directorate has access to the functions and data stored in Bylaws, Shareholders,
 
 
 ***
-Example: Financial Ratios Library Contract
+
+In addition to derived contract methods, DAVs can call outside solidity library functions. For example: 
+
 ```
-library FinancialRatios {
-    function GrossProfit(uint Revenue, uint CostOfSales) returns (uint){
-        return uint(Revenue - CostOfSales);
+library SortingAlgorithms {
+    function selectionSort(uint[] arr) returns (uint[]) {
+      uint minIdx; 
+      uint temp;
+      uint len = arr.length;
+      for(var i = 0; i < len; i++){
+        minIdx = i;
+        for(var j = i+1; j<len; j++){
+           if(arr[j]<arr[minIdx]){
+              minIdx = j;
+           }
+        }
+        temp = arr[i];
+        arr[i] = arr[minIdx];
+        arr[minIdx] = temp;
+      }
+      return arr;
     }
+    
+    ...
 }
 
-contract Venture {
-    function Venture(){...}
+contract DAV {
+    function DAV(){...}
     
-    function calc() public returns (uint){
-        return FinancialRatios.GrossProfit(revenue, cos);
+    function sort(uint[] arr) public returns (uint[]){
+        return SortingAlgorithms.selectionSort(arr);
     }
 }
 ```
+
+The SortingAlgorithms library in this case provides access to sorting algorithms, such as selection sort, which might be helpful when ordering an unordered array of unsigned integers. While a function like this might be better provided internally as part of a derived contract's methods; here we could create a library of sorting algorithms that publicly provides the service.
