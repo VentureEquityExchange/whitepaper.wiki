@@ -2,6 +2,15 @@
 
 **Anatomy of a Decentralized Autonomous Venture**
 
+
+
+
+
+
+
+
+
+
 Decentralized Autonomous Ventures are comprised of a set of Turing-complete contracts, with each contract providing a functionality specific to a task.
 
 Example: Venture Solidity contract
@@ -29,17 +38,10 @@ library FinancialRatios {
     }
 }
 
-contract FinancialStatements {
-    // Pretend 'revenue' and 'cos' values are set from a getter function;
-    uint public revenue = 100; 
-    uint public cos = 50; 
-}
-
-contract Venture is FinancialStatements {
+contract Venture {
     function Venture(){...}
     
     function calc() public returns (uint){
-        // FinancialRatios is a library with functions we can call from within the Venture contract. e.g. GrossProfit()
         return FinancialRatios.GrossProfit(revenue, cos);
     }
 }
