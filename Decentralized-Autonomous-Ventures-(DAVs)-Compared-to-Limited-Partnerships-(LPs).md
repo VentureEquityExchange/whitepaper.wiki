@@ -2,7 +2,7 @@
 
 In the context of private equity a partnership is simply an investment vehicle whose goal is to generate profit for its partners. Unlike a general partnership, a limited partnership distinguishes between those partners who take on an active role in day-to-day operations of the entity, and those who solely provide capital. Investors in this second category are called 'limited partners' and are only liable for the actions of the partnership up to the capital they have contributed. This feature of limited partnerships has understandably made them very popular for fundraising.
 
-Since limited partners are not allowed to take part in management, general partners take on a substantial amount of responsibility. Some of the broad responsibilities with respect to a given fund include:
+Since limited partners are not allowed to contribute to partnership management, general partners take on a substantial amount of responsibility. Some of these broad responsibilities include:
 
 - Determining the structure of the fund (open, closed, etc)
 - Deciding on the general strategy for the fund and the types of investments it will make
@@ -16,9 +16,16 @@ Since limited partners are not allowed to take part in management, general partn
 - Replacing limited partners if a limited partner leaves the fund (for open funds)
 - Distributing any and all profits in a timely manner
 
-For many funds the tasks above still involve the use of a rolodex and a desk phone. DAVs provide a way to streamline these processes for investment managers and some cases automate them entirely. [Need to expand on this]
+The introduction of DAVs provides a way to to streamline these processes, making it easier for fund managers to source and manage both investments and limited partners. 
 
-In most jurisdictions limited partnerships are a form of 'flow-through entity', meaning that their tax liabilities flow through to the individual partners. As a result, the limited partnership does not have to file with local tax authorities. This reduces the complexity of limited partnerships significantly relative to corporations and makes them ideal for exploring the potential of DAVs.
+Let us consider just a few of the challenges of running an open-ended fund in the context of DAVs. 
+
+Once the fund is set up the traditional fund manager needs to get out her rolodex and desk phone to source as many limited partners as are needed for the estimated fund size. This involves having an existing network of accredited and institutional investors who are trustworthy and able to take part in the deal. We believe that this process is antiquated and worse, by restricting participation, reduces the total capital available for funds and ventures alike. Through Venture Equity Exchange the fund manager could instead send out a request to the blockchain for limited partners, providing information on the fund, and instantly receive initial offers from prospective limited partners whose profiles match the needs of the fund and specify that they are available for investment. Information from limited partners could include the amount they are interested in investing, their previous investment history (to assess investor fit), their capital call history, and so on. Unlike the information a fund manager might get from a phone call this information would be guaranteed to be up-to-date and accurate.
+
+Second, in an open-ended fund an investor has the right at any time to redeem their interest in the fund, and so fund must be valued periodically. But valuing a portfolio of illiquid investments in sometimes nascent companies is a difficult and time consuming process. If those companies are DAVs themselves, however, the information needed for valuation is readily available on the blockchain and the process of selecting and executing a valuation method can be automated almost entirely. [If a valuation seems incorrect to a limited partner they can easily check both the information and methodology used by the partnership and (depending on permissions) can even build consensus by requesting additional assessments of the valuation or requesting statistics on existing assessments]. Moreover, since all DAVs have access to the DAE the amount of information available should be higher than for the average early-stage private company and hence the existing valuations should be more accurate and consequently the market should be more efficient.
+
+[Need to expand on this]
+
 
 Operational Responsibilities of LP
 - Percentage ownerships
