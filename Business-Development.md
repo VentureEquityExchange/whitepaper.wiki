@@ -56,4 +56,12 @@ Decentralized smart contracts used through our system will be better for company
 
 Need is detrimental to the product.(Do people want it and do we want to use it?).
 
+Prototype development is the core construct. Get to market strategy is most important.
+
+Great innovation is caused in leaps.
+
+The offering of a decentralized business model for funding is appealing and could be the next curve in business infrastructure development.
+
+Profit Maximisation
+
 
