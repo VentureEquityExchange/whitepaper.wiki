@@ -52,4 +52,8 @@ Decentralized smart contracts used through our system will be better for company
 
 * Standards of tech changes, disruption of systems is a natural process of business evolution.
 
+**Strategy**
+
+Need is detrimental to the product.(Do people want it and do we want to use it?).
+
 
