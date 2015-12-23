@@ -1,6 +1,37 @@
-**Middleware Introduction**
+***
 
-Middleware is a software layer that connects components of enterprise applications; Middleware lies between the operating system and the applications on each side of a distributed computer network and typically supports complex, distributed business software applications.
+In addition to derived contract methods, DAVs can call outside solidity library functions. For example: 
 
-The term Middleware is most commonly used for software that enables communication and management of data in distributed applications. In this more specific sense, middleware can be described as the dash in client-server, or the -to- in peer-to-peer.
-For example, our middleware will enable financial statements recorded on the Ethereum blockchain to be integrated into reporting applications, and will enable financial Ratios to integrate into auditing platforms. This middleware is then built underneath publicly available APIs, information aggregators, and analytics. 
+```
+library SortingAlgorithms {
+    function selectionSort(uint[] arr) returns (uint[]) {
+      uint minIdx; 
+      uint temp;
+      uint len = arr.length;
+      for(var i = 0; i < len; i++){
+        minIdx = i;
+        for(var j = i+1; j<len; j++){
+           if(arr[j]<arr[minIdx]){
+              minIdx = j;
+           }
+        }
+        temp = arr[i];
+        arr[i] = arr[minIdx];
+        arr[minIdx] = temp;
+      }
+      return arr;
+    }
+    
+    ...
+}
+
+contract DAV {
+    function DAV(){...}
+    
+    function sort(uint[] arr) internal returns (uint[]){
+        return SortingAlgorithms.selectionSort(arr);
+    }
+}
+```
+
+The SortingAlgorithms library in this case provides access to sorting algorithms, such as selection sort, which might be helpful when ordering an unordered array of unsigned integers. While a function like this might be better provided internally as part of a derived contract's methods; here we could create a library of sorting algorithms that publicly provides the service.
