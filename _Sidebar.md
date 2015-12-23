@@ -15,7 +15,7 @@
 
 ### Desktop Applications
 - [Directorate](https://github.com/VentureEquityExchange/whitepaper/wiki/DIR%CE%9ECTORAT%CE%9E)
-- [Trade Desk](https://github.com/VentureEquityExchange/TRADE-DESK)
+- [Trade Desk](https://github.com/VentureEquityExchange/whitepaper/wiki/TRAD%CE%9E-D%CE%9ESK)
 
 ### Contract Examples
 - [Overview](https://github.com/VentureEquityExchange/whitepaper/wiki/Library-&-Contract-Services-(Extensible-Middleware-Services))
