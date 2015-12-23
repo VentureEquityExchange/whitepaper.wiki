@@ -1,3 +1,10 @@
+**Derived and Inherited Contracts**
+
+Derived and inherited contracts can be thought of as middleware services that extend a high-level contract's utility through direct calls to functions of lower-level contracts.
+
+lower-level contracts typically provide much of the internal functionality that a contract can use for non-public operations.
+
+***
 **Library Services**
 
 In Ethereum, library contracts can be thought of traditional code libraries, except that these contracts are used inside of other contracts as services, or functions, for doing a specific task. For example, the library example below demonstrates a "Sorting Algorithms" library and provides an example of a selection sort algorithm in solidity code.
