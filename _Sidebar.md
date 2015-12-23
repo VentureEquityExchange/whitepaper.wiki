@@ -14,7 +14,7 @@
 - [Contract Example](https://github.com/VentureEquityExchange/Decentralized-Autonomous-Venture)
 
 ### Desktop Applications
-- [Directorate](https://github.com/VentureEquityExchange/DIRECTORATE)
+- [Directorate](https://github.com/VentureEquityExchange/whitepaper/wiki/DIR%CE%9ECTORAT%CE%9E)
 - [Trade Desk](https://github.com/VentureEquityExchange/TRADE-DESK)
 
 ### Contract Examples
