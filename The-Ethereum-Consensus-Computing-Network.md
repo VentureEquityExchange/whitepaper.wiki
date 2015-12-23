@@ -17,13 +17,3 @@ Ethereum has the ability with the use of consensus networks to change particular
 Financial models can greatly benefit a transparent accountancy system that is automatically created in the blockchain making balance sheets and other such company information easier to create and disseminate.
 
 Information sourcing in any network using Ethereum can be improved, as it is in theory a network that has an infinite amount of space to deposit and receive data from. Fundamentally in the network strength it is also secure so that details cannot be changed once they are deposited as data onto the network.
-
-Briefly Introduce Ethereum and provide where to find details.
-
-Provide a synopsis of how we think Ethereum as a distributed consensus network will change services (financial, informational, commercial, social, etc...)
-
-Why we're using it?
-
-**In the Context of Digital Assets**
-
-Bitcoin, other digital asset services... => discuss turing-completeness and the proof-of-work and proof-of-stake system.
