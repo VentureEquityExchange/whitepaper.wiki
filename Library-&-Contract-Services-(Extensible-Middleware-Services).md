@@ -1,6 +1,10 @@
-***
+**Library Services**
 
-In addition to derived contract methods, DAVs can call outside solidity library functions. For example: 
+In Ethereum, library contracts can be thought of traditional code libraries, except that these contracts are used inside of other contracts as services, or functions, for doing a specific task. For example, the library example below demonstrates a "Sorting Algorithms" library and provides an example of a selection sort algorithm in solidity code.
+
+This function can be called from within another contract and return a result inside the contract where the call originated; it is a call that is made over the Ethereum network to another contract at a unique address.
+
+Example:
 
 ```
 library SortingAlgorithms {
@@ -30,6 +34,7 @@ contract DAV {
     
     function sort(uint[] arr) internal returns (uint[]){
         return SortingAlgorithms.selectionSort(arr);
+        // returns a sorted array processed by the library above.
     }
 }
 ```
