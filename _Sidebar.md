@@ -26,4 +26,4 @@
 - [Directors](https://github.com/VentureEquityExchange/Decentralized-Autonomous-Venture/blob/master/Directors.sol)
 - [Vesting Schedule](https://github.com/VentureEquityExchange/Decentralized-Autonomous-Venture/blob/master/Vesting.sol)
 - [Voting](https://github.com/VentureEquityExchange/Decentralized-Autonomous-Venture/blob/master/Voting.sol)
-- [Documentation on Writing Solidity Contracts](https://solidity.readthedocs.org/en/latest/)
+- [Solidity Contract Documentation](https://solidity.readthedocs.org/en/latest/)
