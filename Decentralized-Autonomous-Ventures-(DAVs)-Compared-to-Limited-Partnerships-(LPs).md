@@ -4,17 +4,17 @@ In the context of private equity a partnership is simply an investment vehicle w
 
 Since limited partners are not allowed to contribute to partnership management, general partners take on a substantial amount of responsibility. Some of these broad responsibilities include:
 
-- Determining the structure of the fund (open, closed, etc)
+- Determining the structure of the fund (open, closed, etc).
 - Deciding on the general strategy for the fund and the types of investments it will make
-- Estimating the size needed for the fund to be successful given its strategy
-- Assessing the fit of limited partners interested in the fund (counter-party risk)
-- Setting the terms of the agreements (bylaws) governing the partners including percentage ownership
-- Assessing the quality of investment opportunities with often limited information
-- Coordinating limited partners to obtain the funds necessary to invest in a timely manner (capital calls)
-- Providing timely and accurate information to limited partners on the fund's performance
-- Addressing any and all questions and concerns limited partners have in a timely manner
-- Replacing limited partners if a limited partner leaves the fund (for open funds)
-- Distributing any and all profits in a timely manner
+- Estimating the size needed for the fund to be successful given its strategy.
+- Assessing the fit of limited partners interested in the fund (counter-party risk).
+- Setting the terms of the agreements (bylaws) governing the partners including percentage ownership.
+- Assessing the quality of investment opportunities with often limited information.
+- Coordinating limited partners to obtain the funds necessary to invest in a timely manner (capital calls).
+- Providing timely and accurate information to limited partners on the fund's performance.
+- Addressing any and all questions and concerns limited partners have in a timely manner.
+- Replacing limited partners if a limited partner leaves the fund (for open funds).
+- Distributing any and all profits in a timely manner.
 
 The introduction of DAVs provides a way to to streamline these processes, making it easier for fund managers to source and manage both investments and limited partners. 
 
