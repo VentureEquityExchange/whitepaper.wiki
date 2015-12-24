@@ -24,17 +24,4 @@ First, after the fund is set up the traditional fund manager needs to get out he
 
 Second, in an open-ended fund an investor has the right at any time to redeem their interest in the fund, and so fund must be valued periodically. But valuing a portfolio of illiquid investments in sometimes nascent companies is a difficult and time consuming process. If those companies are DAVs themselves, however, the information needed for valuation is readily available on the blockchain and the process of selecting and executing a valuation method can be automated almost entirely. [If a valuation seems incorrect to a limited partner they can easily check both the information and methodology used by the partnership and (depending on permissions) can even build consensus by requesting additional assessments of the valuation or requesting statistics on existing assessments]. Moreover, since all DAVs have access to the DAE the amount of information available should be higher than for the average early-stage private company and hence the existing valuations should be more accurate and consequently the market should be more efficient.
 
-[Need to expand on this]
-
-
-Operational Responsibilities of LP
-- Percentage ownerships
-- How the fund is structured (open, closed, etc)
-- terms of the agreements (bylaws) governing the partners
-- counter party risks to partners
-- calls to the limited partners;
-- finding investors / managing shareholder rights
-- distribution of profits/losses to partners
-- 
-
 
