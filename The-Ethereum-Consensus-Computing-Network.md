@@ -12,8 +12,8 @@ One approach to generating consensus is for all processes to agree on a majority
 
 **Industry Options and Internal Corporation Tech Strategy.**
 
-Ethereum has the ability with the use of consensus networks to change particular industries:
+* Ethereum has the ability with the use of consensus networks to change particular industries:
 
-Financial models can greatly benefit a transparent accountancy system that is automatically created in the blockchain making balance sheets and other such company information easier to create and disseminate.
+* Financial models can greatly benefit a transparent accountancy system that is automatically created in the blockchain making balance sheets and other such company information easier to create and disseminate.
 
-Information sourcing in any network using Ethereum can be improved, as it is in theory a network that has an infinite amount of space to deposit and receive data from. Fundamentally in the network strength it is also secure so that details cannot be changed once they are deposited as data onto the network.
+* Information sourcing in any network using Ethereum can be improved, as it is in theory a network that has an infinite amount of space to deposit and receive data from. Fundamentally in the network strength it is also secure so that details cannot be changed once they are deposited as data onto the network.
