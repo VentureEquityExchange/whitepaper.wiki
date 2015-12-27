@@ -9,7 +9,7 @@
 
 ### Decentralized Autonomous Ventures (DAVs)
 - [Overview](https://github.com/VentureEquityExchange/whitepaper/wiki/Decentralized-Autonomous-Ventures-(DAVs))
-- [Comparison to Limited Partnerships](https://github.com/VentureEquityExchange/whitepaper/wiki/Decentralized-Autonomous-Ventures-(DAVs)-Compared-to-Limited-Partnerships-(LPs))
+- [Benefits for Investors](https://github.com/VentureEquityExchange/whitepaper/wiki/Decentralized-Autonomous-Ventures-(DAVs)-Compared-to-Limited-Partnerships-(LPs))
 - [Anatomy of a DAV](https://github.com/VentureEquityExchange/whitepaper/wiki/Anatomy-of-a-Decentralized-Autonomous-Venture)
 - [Contract Example](https://github.com/VentureEquityExchange/Decentralized-Autonomous-Venture)
 
