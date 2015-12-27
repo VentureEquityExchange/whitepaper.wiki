@@ -16,7 +16,7 @@ Like any organization, limited partnerships take a lot of work to run. However, 
 - Replacing limited partners if a limited partner leaves the fund (for open funds).
 - Distributing any and all profits in a timely manner.
 
-The introduction of DAVs provides a way to to streamline some of these processes, making it a) easier for fund managers to source and manage both investments and limited partners, and b) easier for prospective limited partners to source and evaluate limited partnership investment opportunities. 
+DAVs provide a way to streamline some of these processes, making it a) easier for fund managers to source and manage both investments and limited partners, and b) easier for prospective limited partners to source and evaluate limited partnership investment opportunities. 
 
 Let us consider just a couple of the challenges of running, for example, a general open-ended fund and how DAVs help make them easier.
 
