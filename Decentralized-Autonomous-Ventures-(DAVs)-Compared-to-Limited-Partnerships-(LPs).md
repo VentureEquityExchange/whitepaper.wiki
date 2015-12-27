@@ -18,7 +18,7 @@ Since limited partners are not allowed to contribute to partnership management, 
 
 The introduction of DAVs provides a way to to streamline these processes, making it easier for fund managers to source and manage both investments and limited partners. 
 
-Let us consider just a few of the challenges of running an open-ended fund and how DAVs can help fund managers meet them.
+Let us consider just a couple of the challenges of running an open-ended fund and how DAVs can help fund managers meet them.
 
 First, after the fund is set up the traditional fund manager needs to get out her rolodex and desk phone to source as many limited partners as are needed for the fund to reach its required size. This involves having an existing network of accredited and institutional investors who are trustworthy and able to take part in the deal. This process is antiquated and reduces the total capital available for funds and ventures alike by restricting participation. Through Venture Equity Exchange the fund manager could instead send out a request to the blockchain for limited partners, providing the necessary information on the fund, and instantly receive initial offers from prospective limited partners whose profiles match the needs of the fund. Information from limited partners could include the amount they are interested in investing, their previous investment history (to assess investor fit), their capital call history, the minimum reputation a fund manager must have and so on. Unlike the information a fund manager might get from a phone call this information would be guaranteed to be up-to-date and accurate. Moreover, neither party wastes time - whether a match will work is decided instantly.
 
