@@ -1,6 +1,6 @@
 ### Benefits of Decentralized Autonomous Ventures (DAVs) for Investors
 
-The vast majority of private investment takes place through a partnership of one kind or another. In this context a partnership is simply an investment vehicle whose goal is to generate profit for its partners. Perhaps the most popular type of partnership for this purpose is the limited partnership. Unlike a general partnership, a limited partnership distinguishes between those partners who take on an active role in day-to-day operations of the entity, and those who solely provide capital. Investors in this second category are called 'limited partners' and are only liable for the actions of the partnership up to the capital they have contributed. This feature of limited partnerships along with their flow-through tax treatment has certainly helped their popularity.
+The vast majority of private investment takes place through a partnership of one kind or another. In the investment context a partnership is simply an investment vehicle whose goal is to generate profit for its partners. Perhaps the most popular type of partnership for this purpose is the limited partnership. Unlike a general partnership, a limited partnership distinguishes between those partners who take on an active role in day-to-day operations of the entity, and those who solely provide capital. Investors in this second category are called 'limited partners' and are only liable for the actions of the partnership up to the capital they have contributed. This feature of limited partnerships along with their flow-through tax treatment has certainly helped their popularity.
 
 Like any organization, limited partnerships take a lot of work to run. However, since limited partners are not allowed to contribute to partnership management, the general partners take on a disproportionate amount of responsibility. Some of their broad responsibilities include:
 
@@ -16,7 +16,7 @@ Like any organization, limited partnerships take a lot of work to run. However, 
 - Replacing limited partners if a limited partner leaves the fund (for open funds).
 - Distributing any and all profits in a timely manner.
 
-The introduction of DAVs provides a way to to streamline some of these processes, making it easier for fund managers to source and manage both investments and limited partners. 
+The introduction of DAVs provides a way to to streamline some of these processes, making it a) easier for fund managers to source and manage both investments and limited partners, and b) easier for prospective limited partners to source and evaluate limited partnership investment opportunities. 
 
 Let us consider just a couple of the challenges of running, for example, a general open-ended fund and how DAVs help make them easier.
 
