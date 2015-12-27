@@ -1,6 +1,6 @@
 ### Benefits of Decentralized Autonomous Ventures (DAVs) for Investors
 
-In the context of private equity a partnership is simply an investment vehicle whose goal is to generate profit for its partners. Unlike a general partnership, a limited partnership distinguishes between those partners who take on an active role in day-to-day operations of the entity, and those who solely provide capital. Investors in this second category are called 'limited partners' and are only liable for the actions of the partnership up to the capital they have contributed. This feature of limited partnerships has understandably made them very popular for fundraising and so we will use them as an example for our discussions here.
+In the context of private equity a partnership is simply an investment vehicle whose goal is to generate profit for its partners. Unlike a general partnership, a limited partnership distinguishes between those partners who take on an active role in day-to-day operations of the entity, and those who solely provide capital. Investors in this second category are called 'limited partners' and are only liable for the actions of the partnership up to the capital they have contributed. This feature of limited partnerships along with their flow-through tax treatment has understandably made them very popular for fundraising.
 
 Since limited partners are not allowed to contribute to partnership management, general partners take on a substantial amount of responsibility. Some of these broad responsibilities include:
 
