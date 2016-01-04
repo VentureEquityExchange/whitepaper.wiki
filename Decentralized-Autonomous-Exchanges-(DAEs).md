@@ -14,8 +14,6 @@ In other words, "in the market" orders are executed at a price equal to the aver
 Bob submits a bid order of 100 shares @ 6;
 Alice submits an ask order of 100 shares @ 4;
 
-(6+4)/2 == 10/2 == 5
-
 The order settles at the average of the ask and bid price, 5.
 
 Bob saves 1 per share on the order versus his original order.
