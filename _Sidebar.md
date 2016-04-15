@@ -4,7 +4,7 @@
 ### Decentralized Autonomous Exchanges (DAEs)
 - [Overview](https://github.com/VentureEquityExchange/whitepaper/wiki/Decentralized-Autonomous-Exchanges-(DAEs))
 - [Order Execution Process](https://github.com/VentureEquityExchange/whitepaper/wiki/Order-Execution-Process)
-- [Contract Example](https://github.com/VentureEquityExchange/Decentralized-Autonomous-Venture/blob/master/Exchange.sol)
+- [Contract Example](https://github.com/VentureEquityExchange/Decentralized-Autonomous-Venture/blob/ryan-repo/Exchange-v2.sol)
 
 
 ### Decentralized Autonomous Ventures (DAVs)
